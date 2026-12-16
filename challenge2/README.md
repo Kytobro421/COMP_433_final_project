@@ -1,0 +1,49 @@
+# Challenge 2: Transfer Learning with Limited CIFAR-10 Data
+
+This experiment compares pretrained image classifiers while limiting each seed to
+50 CIFAR-10 training images from each of two selected classes. A separate set of
+350 images per class from the CIFAR-10 training partition is used only for
+validation and hyperparameter selection. No CIFAR-10 test images or other
+CIFAR-10 training images are used.
+
+The ViT checkpoint follows the project testbed:
+`vit_tiny_patch16_224.augreg_in21k_ft_in1k`. The additional ConvNeXt checkpoint,
+`convnext_tiny.fb_in22k_ft_in1k`, is pretrained on ImageNet-22k and fine-tuned
+on ImageNet-1k. Neither checkpoint is trained on CIFAR-10. Both use the
+checkpoint's preprocessing configuration provided by `timm`.
+
+## Setup
+
+From this directory, install the dependencies and run the smoke test:
+
+```bash
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python -m experiments.run_experiments \
+  --seeds 0 1 --epochs 3 --methods vit_linear_probe
+```
+
+The CIFAR-10 dataset is downloaded under `./data/`. Pretrained weights are
+cached by `timm` in the user's cache directory. Neither data nor cached weights
+are included in version control. Results are written to
+`results/c2_results.json` by default.
+
+## Methods
+
+- `vit_linear_probe`: freezes the pretrained ViT and trains its two-class head.
+- `vit_partial_ft`: trains the ViT's final transformer block, final norm, and
+  two-class head.
+- `convnext_linear_probe`: freezes a distinct pretrained ConvNeXt-Tiny
+  backbone and trains a two-class linear classifier.
+
+Select one or more with `--methods`; `--seeds` takes one or more integer seeds.
+`--epochs`, `--batch-size`, `--lr-head`, `--lr-backbone`, and `--output` control
+the training run. `--augment` enables `timm`'s training-time transforms; by
+default, training and validation use the checkpoint's non-augmented transform.
+Head and backbone learning rates are applied separately for partial fine-tuning.
+
+The JSON records each seed's selected classes, validation accuracy and loss,
+training and inference durations, and inference time per image. It also reports
+mean and population standard deviation for accuracy, training time, and
+inference time across seeds.

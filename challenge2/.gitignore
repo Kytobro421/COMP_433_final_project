@@ -1,0 +1,8 @@
+/data/
+/.venv/
+/.cache/
+__pycache__/
+*.py[cod]
+*.pth
+*.pt
+*.ckpt

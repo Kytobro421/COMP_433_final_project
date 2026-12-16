@@ -1,0 +1,71 @@
+{
+  "config": {
+    "methods": [
+      "vit_linear_probe"
+    ],
+    "seeds": [
+      0,
+      1
+    ],
+    "epochs": 3,
+    "batch_size": 32,
+    "lr_head": 0.001,
+    "lr_backbone": 0.0001,
+    "augment": false,
+    "device": "mps"
+  },
+  "results": [
+    {
+      "method": "vit_linear_probe",
+      "seed": 0,
+      "classes": [
+        2,
+        8
+      ],
+      "train_samples": 100,
+      "validation_samples": 700,
+      "validation_loss": 0.1516567655972072,
+      "accuracy_pct": 95.71428571428571,
+      "model_setup_seconds": 4.937033792026341,
+      "training_seconds": 2.464767290977761,
+      "inference_seconds": 3.2339391669956967,
+      "inference_ms_per_image": 4.619913095708138
+    },
+    {
+      "method": "vit_linear_probe",
+      "seed": 1,
+      "classes": [
+        2,
+        9
+      ],
+      "train_samples": 100,
+      "validation_samples": 700,
+      "validation_loss": 0.21393213748931886,
+      "accuracy_pct": 94.57142857142857,
+      "model_setup_seconds": 0.2778217919403687,
+      "training_seconds": 0.9406483330531046,
+      "inference_seconds": 3.093453416018747,
+      "inference_ms_per_image": 4.419219165741067
+    }
+  ],
+  "summary": {
+    "vit_linear_probe": {
+      "accuracy_pct": {
+        "mean": 95.14285714285714,
+        "std": 0.5714285714285694
+      },
+      "training_seconds": {
+        "mean": 1.7027078120154329,
+        "std": 0.7620594789623283
+      },
+      "inference_seconds": {
+        "mean": 3.1636962915072218,
+        "std": 0.07024287548847497
+      },
+      "inference_ms_per_image": {
+        "mean": 4.519566130724602,
+        "std": 0.10034696498353535
+      }
+    }
+  }
+}
