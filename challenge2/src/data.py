@@ -86,3 +86,38 @@ def make_loaders(train_data, val_data, seed, batch_size):
         shuffle=False,
     )
     return classes, train_loader, val_loader
+
+
+def make_fixed_loaders(
+    train_data,
+    test_data,
+    classes,
+    train_ids,
+    test_ids,
+    seed,
+    batch_size,
+):
+    """Create official fixed-split loaders for final evaluation."""
+    train_ids = np.asarray(train_ids, dtype=np.int64)
+    test_ids = np.asarray(test_ids, dtype=np.int64)
+    if len(set(map(int, classes))) != 2:
+        raise ValueError("A final split must select exactly two classes")
+    train_subset = TwoClassSubset(train_data, train_ids, classes)
+    test_subset = TwoClassSubset(test_data, test_ids, classes)
+    if len(train_subset) != 100:
+        raise RuntimeError("Each final split must contain exactly 100 training images")
+    if len(test_subset) != 2000:
+        raise RuntimeError("Each final split must contain exactly 2000 test images")
+    train_generator = torch.Generator().manual_seed(seed)
+    train_loader = DataLoader(
+        train_subset,
+        batch_size=batch_size,
+        shuffle=True,
+        generator=train_generator,
+    )
+    test_loader = DataLoader(
+        test_subset,
+        batch_size=batch_size,
+        shuffle=False,
+    )
+    return train_loader, test_loader

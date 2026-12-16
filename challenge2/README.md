@@ -68,3 +68,26 @@ two ViT partial-fine-tuning backbone rates, and partial-fine-tuning with and
 without training augmentation. It writes `results/c2_ablations.json`. The
 summary script writes clean PNG plots, `results/c2_comparison.md`, and
 `results/c2_comparison.json`.
+
+## Fixed final-split evaluation
+
+After validation and hyperparameters are finalized, evaluate a selected method
+on the instructor-provided fixed NPZ splits without tuning or training on test
+images:
+
+```bash
+python -m experiments.evaluate_final \
+  --method vit_partial_ft \
+  --splits ../provided/final_splits.npz \
+  --instances 1 2 3 \
+  --epochs 10 \
+  --lr-head 1e-3 \
+  --lr-backbone 1e-4 \
+  --output results/c2_final_evaluation.json
+```
+
+For the complete 50-split run, omit `--instances`. The final runner creates a
+fresh pretrained checkpoint for every instance, trains only the supplied 100
+training images, evaluates the 2,000 official test images for that instance,
+and reports accuracy mean/std plus training and inference times. Test images
+are never augmented, shuffled into training, or used to choose hyperparameters.
