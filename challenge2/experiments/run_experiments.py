@@ -45,6 +45,12 @@ def parse_args():
     parser.add_argument("--output", type=Path, default=Path("results/c2_results.json"))
     parser.add_argument("--data", type=Path, default=Path("data"))
     parser.add_argument("--augment", action="store_true")
+    parser.add_argument(
+        "--run-name",
+        type=str,
+        default=None,
+        help="Optional label stored in per-run rows and aggregate summaries.",
+    )
     parser.add_argument("--device", type=str, default=None)
     args = parser.parse_args()
     if args.epochs < 1:
@@ -107,14 +113,21 @@ def summarize(results):
         "inference_ms_per_image",
     )
     summary = {}
-    for method in METHODS:
-        method_results = [row for row in results if row["method"] == method]
+    labels = dict.fromkeys(
+        row.get("experiment", row["method"]) for row in results
+    )
+    for label in labels:
+        method_results = [
+            row
+            for row in results
+            if row.get("experiment", row["method"]) == label
+        ]
         if not method_results:
             continue
-        summary[method] = {}
+        summary[label] = {}
         for metric in metrics:
             values = [row[metric] for row in method_results]
-            summary[method][metric] = {
+            summary[label][metric] = {
                 "mean": float(np.mean(values)),
                 "std": float(np.std(values)),
             }
@@ -179,8 +192,12 @@ def run(args):
             inference_seconds = sync_time(device) - inference_start
             row = {
                 "method": method,
+                "experiment": args.run_name or method,
                 "seed": int(seed),
                 "classes": [int(label) for label in classes],
+                "lr_head": args.lr_head,
+                "lr_backbone": args.lr_backbone,
+                "augment": args.augment,
                 "train_samples": len(train_loader.dataset),
                 "validation_samples": len(val_loader.dataset),
                 "validation_loss": metrics["loss"],

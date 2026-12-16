@@ -47,3 +47,24 @@ The JSON records each seed's selected classes, validation accuracy and loss,
 training and inference durations, and inference time per image. It also reports
 mean and population standard deviation for accuracy, training time, and
 inference time across seeds.
+
+## Full and ablation runs
+
+Run the 10-seed method comparison and focused ablations with:
+
+```bash
+python -m experiments.run_experiments \
+  --seeds 0 1 2 3 4 5 6 7 8 9 --epochs 10 \
+  --methods vit_linear_probe vit_partial_ft convnext_linear_probe \
+  --output results/c2_full_10seeds.json
+
+python -m experiments.run_ablations
+
+python -m experiments.summarize_results
+```
+
+The ablation script uses seeds 0–9 and compares two ViT linear head rates,
+two ViT partial-fine-tuning backbone rates, and partial-fine-tuning with and
+without training augmentation. It writes `results/c2_ablations.json`. The
+summary script writes clean PNG plots, `results/c2_comparison.md`, and
+`results/c2_comparison.json`.
