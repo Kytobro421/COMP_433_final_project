@@ -1,0 +1,8 @@
+torch
+torchvision
+timm==1.0.30
+scikit-learn
+numpy
+pandas
+matplotlib
+pillow
