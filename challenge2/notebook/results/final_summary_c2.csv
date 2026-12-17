@@ -1,0 +1,4 @@
+method,acc_mean,acc_std,n,same_type,cross_type,train_s,infer_ms_per_img
+C2 testbed: frozen ViT-Tiny + SGD head,97.174,2.908,50,95.489,98.609,2.523,3.388
+C2-C ViT-B + logreg,99.258,1.03,50,98.722,99.715,1.439,4.933
+C2-C ViT-S + logreg,98.88,1.454,50,98.102,99.543,1.008,3.375

@@ -1,0 +1,28 @@
+method,acc_mean,acc_std,n_seeds,same_type,cross_type,weighted,train_s,infer_ms_per_img
+C2 testbed: frozen ViT-Tiny + SGD head,98.08,3.17,30,94.2,99.26,96.9,1.66,3.34
+C2-A ViT-Tiny + logreg,98.54,2.67,30,95.47,99.47,97.6,0.83,2.97
+C2-A ViT-Tiny + logreg (no flip),98.51,2.7,30,95.53,99.42,97.6,,
+C2-A ViT-Tiny + linear SVM,98.5,2.7,30,95.31,99.47,97.53,,
+C2-A ViT-Tiny + kNN (k=5),95.3,4.14,30,90.57,96.75,93.86,,
+C2-A ViT-Tiny + nearest centroid,98.35,2.91,30,94.94,99.39,97.31,,
+C2-A ViT-Tiny + logreg C=0.0001,98.35,2.92,30,94.98,99.38,97.33,,
+C2-A ViT-Tiny + logreg C=0.001,98.53,2.67,30,95.41,99.48,97.58,,
+C2-A ViT-Tiny + logreg C=0.01,98.65,2.46,30,95.92,99.48,97.82,,
+C2-A ViT-Tiny + logreg C=0.1,98.53,2.69,30,95.31,99.51,97.55,,
+C2-A ViT-Tiny + logreg C=1,98.45,2.75,30,95.02,99.49,97.4,,
+C2-A ViT-Tiny + logreg C=10,98.3,3.02,30,94.49,99.47,97.14,,
+C2-A ViT-Tiny + logreg C=100,98.19,3.16,30,94.1,99.43,96.95,,
+C2-B FT last 0 blocks,97.48,3.18,30,93.67,98.64,96.32,1.94,3.12
+C2-B FT last 2 blocks,97.61,3.07,30,93.76,98.79,96.44,2.46,3.15
+C2-B FT last 4 blocks,97.73,3.05,30,93.78,98.94,96.53,2.95,3.17
+C2-B FT last 12 blocks,98.0,2.74,30,94.37,99.11,96.89,5.0,3.14
+C2-B LP-FT last 2 blocks,98.3,3.63,30,94.29,99.53,97.08,3.38,3.15
+C2-B LP-FT last 12 blocks,98.96,2.89,30,96.18,99.8,98.11,5.87,3.1
+"C2-B FT last 2 blocks, 60 epochs",97.65,3.15,30,93.59,98.89,96.42,4.33,3.27
+"C2-B FT last 2 blocks, backbone lr 2e-4",97.87,2.98,30,94.04,99.04,96.71,2.42,3.12
+"C2-B FT last 2 blocks, no augmentation",97.23,3.19,30,93.1,98.48,95.97,2.33,3.08
+C2-C ViT-S + logreg,99.26,1.46,30,97.71,99.73,98.79,0.89,3.24
+C2-C ViT-B + logreg,99.56,1.0,30,98.59,99.86,99.27,1.53,4.88
+C2-C ConvNeXt-T + logreg,99.06,2.1,30,97.14,99.64,98.47,1.22,3.97
+C2-C ensemble ViT-B + ConvNeXt-T,99.53,1.09,30,98.55,99.83,99.23,2.51,8.96
+C2-C ensemble all four,99.57,1.09,30,98.59,99.87,99.27,3.19,14.6
