@@ -17,7 +17,7 @@ into this directory or specify its location using `--splits`.
 - `experiment.py`: Shared experimental framework.
 - `vit.py`: Vision Transformer implementation.
 - `cnn.py`: CNN implementation (pending).
-- `scattering.py`: Scattering transform implementation (pending).
+- `scattering.py`: Fixed scattering transform (Kymatio, J=2, L=8) + BatchNorm + linear classifier.
 - `requirements.txt`: Project dependencies.
 - `results/`: Automatically generated experimental results.
 
@@ -37,12 +37,22 @@ python vit.py --dev-runs 1 --epochs 1 --output results/debug.csv
 python vit.py --output results/vit_dev.csv
 ```
 
+Scattering:
+
+```bash
+python scattering.py --output results/scattering_dev.csv
+```
+
 ### Final Evaluation
 
 Only run after finalizing the architecture and hyperparameters:
 
 ```bash
 python vit.py --stage final --output results/vit_final.csv
+```
+
+```bash
+python scattering.py --stage final --output results/scattering_final.csv
 ```
 
 Specify any hyperparameters that differ from the defaults.
@@ -90,7 +100,7 @@ procedure. Feature extraction must be included in timing.
 - [x] Baseline ViT
 - [ ] End-to-end testing
 - [ ] Baseline CNN
-- [ ] Scattering transform
+- [x] Scattering transform
 - [ ] Hyperparameter tuning
 - [ ] Final evaluation
 - [ ] Results analysis
