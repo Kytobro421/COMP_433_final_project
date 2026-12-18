@@ -18,10 +18,12 @@ Run all commands from the `challenge1` directory. The professor's official split
 - `experiment_update1.py`: Updated experimental framework used by the CNN and ViT.
 - `vit.py`: Vision Transformer implementation.
 - `cnn.py`: CNN implementation.
-- `scattering.py`: Scattering transform implementation.
+- `scattering.py`: Fixed scattering transform (Kymatio, J=2, L=8) + BatchNorm + linear classifier.
+- `C1_Scattering.ipynb`: Scattering transform notebook.
 - `plot_history.py`: Generates training and validation curves.
 - `requirements.txt`: Project dependencies.
-- `results/`: Experimental results and graphs.
+- `results/`: CNN and ViT experimental results and graphs.
+- `results_scattering/`: Scattering transform experimental results.
 
 ## 3. Running Experiments
 
@@ -81,6 +83,7 @@ python3 vit.py --embed-dim 64 --device cpu --output results/vit_embed64.csv
 ```bash
 python3 cnn.py --augment --filters 32 --device cpu --output results/cnn_selected_dev.csv
 python3 vit.py --device cpu --output results/vit_selected_dev.csv
+python3 scattering.py --output results_scattering/scattering_dev.csv
 ```
 
 ### Final Evaluation
@@ -89,6 +92,8 @@ python3 vit.py --device cpu --output results/vit_selected_dev.csv
 python3 cnn.py --stage final --augment --filters 32 --device cpu --splits ../provided/final_splits.npz --output results/cnn_final.csv
 
 python3 vit.py --stage final --device cpu --splits ../provided/final_splits.npz --output results/vit_final.csv
+
+python3 scattering.py --stage final --splits ../provided/final_splits.npz --output results_scattering/scattering_final.csv
 ```
 
 Use a different output filename when reproducing experiments, as existing CSV files cannot be overwritten.
@@ -123,7 +128,7 @@ Use a different output filename when reproducing experiments, as existing CSV fi
 
 - CNN: 32/64 filters with data augmentation.
 - ViT: Embedding dimension of 128 without data augmentation.
-- All other hyperparameters remain at their default values.
+- All other CNN and ViT hyperparameters remain at their default values.
 
 ## 5. Performance Metrics
 
@@ -134,6 +139,8 @@ Use a different output filename when reproducing experiments, as existing CSV fi
 - Inference time per image
 
 For the CNN and ViT, training time includes model initialization. Inference time includes data loading, device transfers and accuracy computation.
+
+Scattering transform timing must include feature extraction.
 
 Results are saved as CSV and JSON files. Learning curves are saved as CSV and PNG files.
 

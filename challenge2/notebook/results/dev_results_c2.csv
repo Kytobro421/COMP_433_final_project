@@ -1,0 +1,841 @@
+method,mode,seed,classes,pair,acc,train_s,infer_ms_per_img,device
+C2 testbed: frozen ViT-Tiny + SGD head,end-to-end,0,bird-ship,cross-type,98.57142857142858,1.774154056000043,3.65997053571391,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,end-to-end,1,bird-truck,cross-type,98.85714285714286,1.739410713000325,3.020994605714285,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,end-to-end,2,deer-automobile,cross-type,99.57142857142857,1.563200437999967,3.0139688942855565,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,end-to-end,3,dog-deer,same-type,97.0,1.5943320850001328,3.0089386842856976,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,end-to-end,4,cat-ship,cross-type,99.14285714285714,1.5853561399999307,3.7186963885713857,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,end-to-end,5,truck-dog,cross-type,99.42857142857143,1.8845497590000377,3.054346134285879,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,end-to-end,6,ship-automobile,same-type,98.42857142857143,1.575002506999681,3.056019910000032,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,end-to-end,7,ship-dog,cross-type,99.71428571428571,1.596305370999744,3.8222234985719945,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,end-to-end,8,ship-frog,cross-type,99.0,1.7552354800000103,3.0031356499999413,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,end-to-end,9,ship-deer,cross-type,99.0,1.5653567050003403,3.0140191885714427,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,end-to-end,10,ship-bird,cross-type,99.0,1.5659830549998333,3.181542960000375,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,end-to-end,11,horse-ship,cross-type,99.42857142857143,1.7411624080000365,3.3598627771432024,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,end-to-end,12,dog-ship,cross-type,99.42857142857143,1.5925124410000535,3.789408032857214,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,end-to-end,13,cat-dog,same-type,83.0,2.037595096000132,3.8542236171432314,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,end-to-end,14,cat-truck,cross-type,98.28571428571429,1.711738585999683,3.3820140357147466,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,end-to-end,15,bird-frog,same-type,95.85714285714285,1.5708018960003756,3.0456025557142703,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,end-to-end,16,frog-bird,same-type,93.85714285714286,1.584717067999918,3.0558943900002435,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,end-to-end,17,horse-bird,same-type,96.85714285714285,1.5692529579996517,3.8276272157145286,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,end-to-end,18,horse-truck,cross-type,99.0,1.6228359269998691,3.038048158571525,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,end-to-end,19,automobile-horse,cross-type,99.57142857142857,1.5936068920000253,3.0450456700002957,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,end-to-end,20,horse-automobile,cross-type,99.57142857142857,1.5673135600000023,3.3674522842855885,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,end-to-end,21,automobile-bird,cross-type,99.28571428571429,1.7182581229999414,3.074191158571661,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,end-to-end,22,bird-automobile,cross-type,99.57142857142857,1.602656460000162,3.013251207142795,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,end-to-end,23,dog-ship,cross-type,99.57142857142857,1.5705360229999314,3.025353885714789,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,end-to-end,24,truck-deer,cross-type,99.57142857142857,2.026693744000113,4.742866308571528,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,end-to-end,25,dog-automobile,cross-type,100.0,1.5908681870000692,3.220597678571591,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,end-to-end,26,ship-deer,cross-type,99.0,1.5912911680002253,3.2524699457137882,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,end-to-end,27,deer-bird,same-type,94.42857142857143,1.590121747000012,4.136093541428636,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,end-to-end,28,truck-bird,cross-type,99.0,1.598732813999959,3.2505159085712876,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,end-to-end,29,ship-frog,cross-type,99.42857142857143,1.6195951689996946,3.2544571442862695,Tesla T4
+C2-A ViT-Tiny + logreg,cached,0,bird-ship,cross-type,99.0,,,Tesla T4
+C2-A ViT-Tiny + logreg,cached,1,bird-truck,cross-type,99.42857142857143,,,Tesla T4
+C2-A ViT-Tiny + logreg,cached,2,deer-automobile,cross-type,99.71428571428571,,,Tesla T4
+C2-A ViT-Tiny + logreg,cached,3,dog-deer,same-type,98.14285714285714,,,Tesla T4
+C2-A ViT-Tiny + logreg,cached,4,cat-ship,cross-type,99.28571428571429,,,Tesla T4
+C2-A ViT-Tiny + logreg,cached,5,truck-dog,cross-type,99.57142857142857,,,Tesla T4
+C2-A ViT-Tiny + logreg,cached,6,ship-automobile,same-type,99.0,,,Tesla T4
+C2-A ViT-Tiny + logreg,cached,7,ship-dog,cross-type,99.85714285714286,,,Tesla T4
+C2-A ViT-Tiny + logreg,cached,8,ship-frog,cross-type,99.28571428571429,,,Tesla T4
+C2-A ViT-Tiny + logreg,cached,9,ship-deer,cross-type,99.71428571428571,,,Tesla T4
+C2-A ViT-Tiny + logreg,cached,10,ship-bird,cross-type,99.42857142857143,,,Tesla T4
+C2-A ViT-Tiny + logreg,cached,11,horse-ship,cross-type,99.42857142857143,,,Tesla T4
+C2-A ViT-Tiny + logreg,cached,12,dog-ship,cross-type,99.71428571428571,,,Tesla T4
+C2-A ViT-Tiny + logreg,cached,13,cat-dog,same-type,85.57142857142857,,,Tesla T4
+C2-A ViT-Tiny + logreg,cached,14,cat-truck,cross-type,98.71428571428571,,,Tesla T4
+C2-A ViT-Tiny + logreg,cached,15,bird-frog,same-type,96.85714285714285,,,Tesla T4
+C2-A ViT-Tiny + logreg,cached,16,frog-bird,same-type,96.28571428571429,,,Tesla T4
+C2-A ViT-Tiny + logreg,cached,17,horse-bird,same-type,97.71428571428571,,,Tesla T4
+C2-A ViT-Tiny + logreg,cached,18,horse-truck,cross-type,99.42857142857143,,,Tesla T4
+C2-A ViT-Tiny + logreg,cached,19,automobile-horse,cross-type,99.57142857142857,,,Tesla T4
+C2-A ViT-Tiny + logreg,cached,20,horse-automobile,cross-type,99.85714285714286,,,Tesla T4
+C2-A ViT-Tiny + logreg,cached,21,automobile-bird,cross-type,99.0,,,Tesla T4
+C2-A ViT-Tiny + logreg,cached,22,bird-automobile,cross-type,99.85714285714286,,,Tesla T4
+C2-A ViT-Tiny + logreg,cached,23,dog-ship,cross-type,99.57142857142857,,,Tesla T4
+C2-A ViT-Tiny + logreg,cached,24,truck-deer,cross-type,99.0,,,Tesla T4
+C2-A ViT-Tiny + logreg,cached,25,dog-automobile,cross-type,99.85714285714286,,,Tesla T4
+C2-A ViT-Tiny + logreg,cached,26,ship-deer,cross-type,99.57142857142857,,,Tesla T4
+C2-A ViT-Tiny + logreg,cached,27,deer-bird,same-type,94.71428571428572,,,Tesla T4
+C2-A ViT-Tiny + logreg,cached,28,truck-bird,cross-type,99.57142857142857,,,Tesla T4
+C2-A ViT-Tiny + logreg,cached,29,ship-frog,cross-type,99.42857142857143,,,Tesla T4
+C2-A ViT-Tiny + logreg (no flip),cached,0,bird-ship,cross-type,98.85714285714286,,,Tesla T4
+C2-A ViT-Tiny + logreg (no flip),cached,1,bird-truck,cross-type,99.14285714285714,,,Tesla T4
+C2-A ViT-Tiny + logreg (no flip),cached,2,deer-automobile,cross-type,99.85714285714286,,,Tesla T4
+C2-A ViT-Tiny + logreg (no flip),cached,3,dog-deer,same-type,98.14285714285714,,,Tesla T4
+C2-A ViT-Tiny + logreg (no flip),cached,4,cat-ship,cross-type,99.42857142857143,,,Tesla T4
+C2-A ViT-Tiny + logreg (no flip),cached,5,truck-dog,cross-type,99.57142857142857,,,Tesla T4
+C2-A ViT-Tiny + logreg (no flip),cached,6,ship-automobile,same-type,99.14285714285714,,,Tesla T4
+C2-A ViT-Tiny + logreg (no flip),cached,7,ship-dog,cross-type,99.71428571428571,,,Tesla T4
+C2-A ViT-Tiny + logreg (no flip),cached,8,ship-frog,cross-type,99.14285714285714,,,Tesla T4
+C2-A ViT-Tiny + logreg (no flip),cached,9,ship-deer,cross-type,99.71428571428571,,,Tesla T4
+C2-A ViT-Tiny + logreg (no flip),cached,10,ship-bird,cross-type,99.42857142857143,,,Tesla T4
+C2-A ViT-Tiny + logreg (no flip),cached,11,horse-ship,cross-type,99.42857142857143,,,Tesla T4
+C2-A ViT-Tiny + logreg (no flip),cached,12,dog-ship,cross-type,99.71428571428571,,,Tesla T4
+C2-A ViT-Tiny + logreg (no flip),cached,13,cat-dog,same-type,85.14285714285714,,,Tesla T4
+C2-A ViT-Tiny + logreg (no flip),cached,14,cat-truck,cross-type,98.71428571428571,,,Tesla T4
+C2-A ViT-Tiny + logreg (no flip),cached,15,bird-frog,same-type,96.85714285714285,,,Tesla T4
+C2-A ViT-Tiny + logreg (no flip),cached,16,frog-bird,same-type,96.28571428571429,,,Tesla T4
+C2-A ViT-Tiny + logreg (no flip),cached,17,horse-bird,same-type,97.71428571428571,,,Tesla T4
+C2-A ViT-Tiny + logreg (no flip),cached,18,horse-truck,cross-type,99.42857142857143,,,Tesla T4
+C2-A ViT-Tiny + logreg (no flip),cached,19,automobile-horse,cross-type,99.57142857142857,,,Tesla T4
+C2-A ViT-Tiny + logreg (no flip),cached,20,horse-automobile,cross-type,99.85714285714286,,,Tesla T4
+C2-A ViT-Tiny + logreg (no flip),cached,21,automobile-bird,cross-type,99.0,,,Tesla T4
+C2-A ViT-Tiny + logreg (no flip),cached,22,bird-automobile,cross-type,99.71428571428571,,,Tesla T4
+C2-A ViT-Tiny + logreg (no flip),cached,23,dog-ship,cross-type,99.28571428571429,,,Tesla T4
+C2-A ViT-Tiny + logreg (no flip),cached,24,truck-deer,cross-type,98.85714285714286,,,Tesla T4
+C2-A ViT-Tiny + logreg (no flip),cached,25,dog-automobile,cross-type,99.71428571428571,,,Tesla T4
+C2-A ViT-Tiny + logreg (no flip),cached,26,ship-deer,cross-type,99.57142857142857,,,Tesla T4
+C2-A ViT-Tiny + logreg (no flip),cached,27,deer-bird,same-type,95.42857142857143,,,Tesla T4
+C2-A ViT-Tiny + logreg (no flip),cached,28,truck-bird,cross-type,99.42857142857143,,,Tesla T4
+C2-A ViT-Tiny + logreg (no flip),cached,29,ship-frog,cross-type,99.42857142857143,,,Tesla T4
+C2-A ViT-Tiny + linear SVM,cached,0,bird-ship,cross-type,98.85714285714286,,,Tesla T4
+C2-A ViT-Tiny + linear SVM,cached,1,bird-truck,cross-type,99.28571428571429,,,Tesla T4
+C2-A ViT-Tiny + linear SVM,cached,2,deer-automobile,cross-type,99.71428571428571,,,Tesla T4
+C2-A ViT-Tiny + linear SVM,cached,3,dog-deer,same-type,98.14285714285714,,,Tesla T4
+C2-A ViT-Tiny + linear SVM,cached,4,cat-ship,cross-type,99.28571428571429,,,Tesla T4
+C2-A ViT-Tiny + linear SVM,cached,5,truck-dog,cross-type,99.57142857142857,,,Tesla T4
+C2-A ViT-Tiny + linear SVM,cached,6,ship-automobile,same-type,99.0,,,Tesla T4
+C2-A ViT-Tiny + linear SVM,cached,7,ship-dog,cross-type,99.85714285714286,,,Tesla T4
+C2-A ViT-Tiny + linear SVM,cached,8,ship-frog,cross-type,99.28571428571429,,,Tesla T4
+C2-A ViT-Tiny + linear SVM,cached,9,ship-deer,cross-type,99.71428571428571,,,Tesla T4
+C2-A ViT-Tiny + linear SVM,cached,10,ship-bird,cross-type,99.42857142857143,,,Tesla T4
+C2-A ViT-Tiny + linear SVM,cached,11,horse-ship,cross-type,99.42857142857143,,,Tesla T4
+C2-A ViT-Tiny + linear SVM,cached,12,dog-ship,cross-type,99.71428571428571,,,Tesla T4
+C2-A ViT-Tiny + linear SVM,cached,13,cat-dog,same-type,85.71428571428571,,,Tesla T4
+C2-A ViT-Tiny + linear SVM,cached,14,cat-truck,cross-type,98.71428571428571,,,Tesla T4
+C2-A ViT-Tiny + linear SVM,cached,15,bird-frog,same-type,97.0,,,Tesla T4
+C2-A ViT-Tiny + linear SVM,cached,16,frog-bird,same-type,96.28571428571429,,,Tesla T4
+C2-A ViT-Tiny + linear SVM,cached,17,horse-bird,same-type,97.28571428571429,,,Tesla T4
+C2-A ViT-Tiny + linear SVM,cached,18,horse-truck,cross-type,99.42857142857143,,,Tesla T4
+C2-A ViT-Tiny + linear SVM,cached,19,automobile-horse,cross-type,99.57142857142857,,,Tesla T4
+C2-A ViT-Tiny + linear SVM,cached,20,horse-automobile,cross-type,99.85714285714286,,,Tesla T4
+C2-A ViT-Tiny + linear SVM,cached,21,automobile-bird,cross-type,99.28571428571429,,,Tesla T4
+C2-A ViT-Tiny + linear SVM,cached,22,bird-automobile,cross-type,99.85714285714286,,,Tesla T4
+C2-A ViT-Tiny + linear SVM,cached,23,dog-ship,cross-type,99.57142857142857,,,Tesla T4
+C2-A ViT-Tiny + linear SVM,cached,24,truck-deer,cross-type,99.0,,,Tesla T4
+C2-A ViT-Tiny + linear SVM,cached,25,dog-automobile,cross-type,99.85714285714286,,,Tesla T4
+C2-A ViT-Tiny + linear SVM,cached,26,ship-deer,cross-type,99.57142857142857,,,Tesla T4
+C2-A ViT-Tiny + linear SVM,cached,27,deer-bird,same-type,93.71428571428572,,,Tesla T4
+C2-A ViT-Tiny + linear SVM,cached,28,truck-bird,cross-type,99.57142857142857,,,Tesla T4
+C2-A ViT-Tiny + linear SVM,cached,29,ship-frog,cross-type,99.42857142857143,,,Tesla T4
+C2-A ViT-Tiny + kNN (k=5),cached,0,bird-ship,cross-type,94.28571428571428,,,Tesla T4
+C2-A ViT-Tiny + kNN (k=5),cached,1,bird-truck,cross-type,97.85714285714285,,,Tesla T4
+C2-A ViT-Tiny + kNN (k=5),cached,2,deer-automobile,cross-type,96.57142857142857,,,Tesla T4
+C2-A ViT-Tiny + kNN (k=5),cached,3,dog-deer,same-type,93.42857142857143,,,Tesla T4
+C2-A ViT-Tiny + kNN (k=5),cached,4,cat-ship,cross-type,95.0,,,Tesla T4
+C2-A ViT-Tiny + kNN (k=5),cached,5,truck-dog,cross-type,97.14285714285714,,,Tesla T4
+C2-A ViT-Tiny + kNN (k=5),cached,6,ship-automobile,same-type,96.85714285714285,,,Tesla T4
+C2-A ViT-Tiny + kNN (k=5),cached,7,ship-dog,cross-type,96.57142857142857,,,Tesla T4
+C2-A ViT-Tiny + kNN (k=5),cached,8,ship-frog,cross-type,99.14285714285714,,,Tesla T4
+C2-A ViT-Tiny + kNN (k=5),cached,9,ship-deer,cross-type,98.85714285714286,,,Tesla T4
+C2-A ViT-Tiny + kNN (k=5),cached,10,ship-bird,cross-type,96.0,,,Tesla T4
+C2-A ViT-Tiny + kNN (k=5),cached,11,horse-ship,cross-type,97.57142857142857,,,Tesla T4
+C2-A ViT-Tiny + kNN (k=5),cached,12,dog-ship,cross-type,94.85714285714286,,,Tesla T4
+C2-A ViT-Tiny + kNN (k=5),cached,13,cat-dog,same-type,80.57142857142857,,,Tesla T4
+C2-A ViT-Tiny + kNN (k=5),cached,14,cat-truck,cross-type,96.57142857142857,,,Tesla T4
+C2-A ViT-Tiny + kNN (k=5),cached,15,bird-frog,same-type,88.42857142857142,,,Tesla T4
+C2-A ViT-Tiny + kNN (k=5),cached,16,frog-bird,same-type,92.85714285714286,,,Tesla T4
+C2-A ViT-Tiny + kNN (k=5),cached,17,horse-bird,same-type,96.14285714285714,,,Tesla T4
+C2-A ViT-Tiny + kNN (k=5),cached,18,horse-truck,cross-type,98.0,,,Tesla T4
+C2-A ViT-Tiny + kNN (k=5),cached,19,automobile-horse,cross-type,98.28571428571429,,,Tesla T4
+C2-A ViT-Tiny + kNN (k=5),cached,20,horse-automobile,cross-type,96.28571428571429,,,Tesla T4
+C2-A ViT-Tiny + kNN (k=5),cached,21,automobile-bird,cross-type,96.57142857142857,,,Tesla T4
+C2-A ViT-Tiny + kNN (k=5),cached,22,bird-automobile,cross-type,97.85714285714285,,,Tesla T4
+C2-A ViT-Tiny + kNN (k=5),cached,23,dog-ship,cross-type,90.14285714285715,,,Tesla T4
+C2-A ViT-Tiny + kNN (k=5),cached,24,truck-deer,cross-type,98.28571428571429,,,Tesla T4
+C2-A ViT-Tiny + kNN (k=5),cached,25,dog-automobile,cross-type,93.85714285714286,,,Tesla T4
+C2-A ViT-Tiny + kNN (k=5),cached,26,ship-deer,cross-type,99.14285714285714,,,Tesla T4
+C2-A ViT-Tiny + kNN (k=5),cached,27,deer-bird,same-type,85.71428571428571,,,Tesla T4
+C2-A ViT-Tiny + kNN (k=5),cached,28,truck-bird,cross-type,97.14285714285714,,,Tesla T4
+C2-A ViT-Tiny + kNN (k=5),cached,29,ship-frog,cross-type,99.14285714285714,,,Tesla T4
+C2-A ViT-Tiny + nearest centroid,cached,0,bird-ship,cross-type,98.85714285714286,,,Tesla T4
+C2-A ViT-Tiny + nearest centroid,cached,1,bird-truck,cross-type,99.14285714285714,,,Tesla T4
+C2-A ViT-Tiny + nearest centroid,cached,2,deer-automobile,cross-type,99.85714285714286,,,Tesla T4
+C2-A ViT-Tiny + nearest centroid,cached,3,dog-deer,same-type,97.71428571428571,,,Tesla T4
+C2-A ViT-Tiny + nearest centroid,cached,4,cat-ship,cross-type,99.28571428571429,,,Tesla T4
+C2-A ViT-Tiny + nearest centroid,cached,5,truck-dog,cross-type,99.57142857142857,,,Tesla T4
+C2-A ViT-Tiny + nearest centroid,cached,6,ship-automobile,same-type,99.28571428571429,,,Tesla T4
+C2-A ViT-Tiny + nearest centroid,cached,7,ship-dog,cross-type,99.71428571428571,,,Tesla T4
+C2-A ViT-Tiny + nearest centroid,cached,8,ship-frog,cross-type,99.28571428571429,,,Tesla T4
+C2-A ViT-Tiny + nearest centroid,cached,9,ship-deer,cross-type,99.57142857142857,,,Tesla T4
+C2-A ViT-Tiny + nearest centroid,cached,10,ship-bird,cross-type,99.42857142857143,,,Tesla T4
+C2-A ViT-Tiny + nearest centroid,cached,11,horse-ship,cross-type,99.57142857142857,,,Tesla T4
+C2-A ViT-Tiny + nearest centroid,cached,12,dog-ship,cross-type,99.71428571428571,,,Tesla T4
+C2-A ViT-Tiny + nearest centroid,cached,13,cat-dog,same-type,84.42857142857143,,,Tesla T4
+C2-A ViT-Tiny + nearest centroid,cached,14,cat-truck,cross-type,98.71428571428571,,,Tesla T4
+C2-A ViT-Tiny + nearest centroid,cached,15,bird-frog,same-type,96.28571428571429,,,Tesla T4
+C2-A ViT-Tiny + nearest centroid,cached,16,frog-bird,same-type,96.42857142857143,,,Tesla T4
+C2-A ViT-Tiny + nearest centroid,cached,17,horse-bird,same-type,96.71428571428572,,,Tesla T4
+C2-A ViT-Tiny + nearest centroid,cached,18,horse-truck,cross-type,99.71428571428571,,,Tesla T4
+C2-A ViT-Tiny + nearest centroid,cached,19,automobile-horse,cross-type,99.28571428571429,,,Tesla T4
+C2-A ViT-Tiny + nearest centroid,cached,20,horse-automobile,cross-type,99.85714285714286,,,Tesla T4
+C2-A ViT-Tiny + nearest centroid,cached,21,automobile-bird,cross-type,98.85714285714286,,,Tesla T4
+C2-A ViT-Tiny + nearest centroid,cached,22,bird-automobile,cross-type,99.71428571428571,,,Tesla T4
+C2-A ViT-Tiny + nearest centroid,cached,23,dog-ship,cross-type,99.0,,,Tesla T4
+C2-A ViT-Tiny + nearest centroid,cached,24,truck-deer,cross-type,98.71428571428571,,,Tesla T4
+C2-A ViT-Tiny + nearest centroid,cached,25,dog-automobile,cross-type,99.71428571428571,,,Tesla T4
+C2-A ViT-Tiny + nearest centroid,cached,26,ship-deer,cross-type,99.42857142857143,,,Tesla T4
+C2-A ViT-Tiny + nearest centroid,cached,27,deer-bird,same-type,93.71428571428572,,,Tesla T4
+C2-A ViT-Tiny + nearest centroid,cached,28,truck-bird,cross-type,99.42857142857143,,,Tesla T4
+C2-A ViT-Tiny + nearest centroid,cached,29,ship-frog,cross-type,99.42857142857143,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.0001,cached,0,bird-ship,cross-type,98.85714285714286,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.0001,cached,1,bird-truck,cross-type,99.14285714285714,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.0001,cached,2,deer-automobile,cross-type,99.85714285714286,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.0001,cached,3,dog-deer,same-type,97.85714285714285,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.0001,cached,4,cat-ship,cross-type,99.28571428571429,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.0001,cached,5,truck-dog,cross-type,99.57142857142857,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.0001,cached,6,ship-automobile,same-type,99.14285714285714,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.0001,cached,7,ship-dog,cross-type,99.71428571428571,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.0001,cached,8,ship-frog,cross-type,99.14285714285714,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.0001,cached,9,ship-deer,cross-type,99.57142857142857,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.0001,cached,10,ship-bird,cross-type,99.42857142857143,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.0001,cached,11,horse-ship,cross-type,99.57142857142857,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.0001,cached,12,dog-ship,cross-type,99.71428571428571,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.0001,cached,13,cat-dog,same-type,84.28571428571429,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.0001,cached,14,cat-truck,cross-type,98.71428571428571,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.0001,cached,15,bird-frog,same-type,96.42857142857143,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.0001,cached,16,frog-bird,same-type,96.42857142857143,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.0001,cached,17,horse-bird,same-type,96.85714285714285,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.0001,cached,18,horse-truck,cross-type,99.71428571428571,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.0001,cached,19,automobile-horse,cross-type,99.28571428571429,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.0001,cached,20,horse-automobile,cross-type,99.85714285714286,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.0001,cached,21,automobile-bird,cross-type,98.85714285714286,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.0001,cached,22,bird-automobile,cross-type,99.71428571428571,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.0001,cached,23,dog-ship,cross-type,99.0,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.0001,cached,24,truck-deer,cross-type,98.71428571428571,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.0001,cached,25,dog-automobile,cross-type,99.71428571428571,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.0001,cached,26,ship-deer,cross-type,99.42857142857143,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.0001,cached,27,deer-bird,same-type,93.85714285714286,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.0001,cached,28,truck-bird,cross-type,99.42857142857143,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.0001,cached,29,ship-frog,cross-type,99.42857142857143,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.001,cached,0,bird-ship,cross-type,99.0,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.001,cached,1,bird-truck,cross-type,99.42857142857143,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.001,cached,2,deer-automobile,cross-type,99.71428571428571,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.001,cached,3,dog-deer,same-type,98.14285714285714,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.001,cached,4,cat-ship,cross-type,99.28571428571429,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.001,cached,5,truck-dog,cross-type,99.57142857142857,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.001,cached,6,ship-automobile,same-type,99.0,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.001,cached,7,ship-dog,cross-type,99.85714285714286,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.001,cached,8,ship-frog,cross-type,99.28571428571429,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.001,cached,9,ship-deer,cross-type,99.71428571428571,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.001,cached,10,ship-bird,cross-type,99.42857142857143,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.001,cached,11,horse-ship,cross-type,99.57142857142857,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.001,cached,12,dog-ship,cross-type,99.71428571428571,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.001,cached,13,cat-dog,same-type,85.71428571428571,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.001,cached,14,cat-truck,cross-type,98.71428571428571,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.001,cached,15,bird-frog,same-type,96.85714285714285,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.001,cached,16,frog-bird,same-type,96.42857142857143,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.001,cached,17,horse-bird,same-type,97.28571428571429,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.001,cached,18,horse-truck,cross-type,99.71428571428571,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.001,cached,19,automobile-horse,cross-type,99.57142857142857,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.001,cached,20,horse-automobile,cross-type,99.85714285714286,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.001,cached,21,automobile-bird,cross-type,98.85714285714286,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.001,cached,22,bird-automobile,cross-type,99.85714285714286,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.001,cached,23,dog-ship,cross-type,99.57142857142857,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.001,cached,24,truck-deer,cross-type,99.0,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.001,cached,25,dog-automobile,cross-type,99.85714285714286,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.001,cached,26,ship-deer,cross-type,99.57142857142857,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.001,cached,27,deer-bird,same-type,94.42857142857143,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.001,cached,28,truck-bird,cross-type,99.57142857142857,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.001,cached,29,ship-frog,cross-type,99.42857142857143,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.01,cached,0,bird-ship,cross-type,99.28571428571429,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.01,cached,1,bird-truck,cross-type,99.42857142857143,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.01,cached,2,deer-automobile,cross-type,99.57142857142857,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.01,cached,3,dog-deer,same-type,98.42857142857143,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.01,cached,4,cat-ship,cross-type,99.57142857142857,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.01,cached,5,truck-dog,cross-type,99.85714285714286,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.01,cached,6,ship-automobile,same-type,99.14285714285714,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.01,cached,7,ship-dog,cross-type,100.0,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.01,cached,8,ship-frog,cross-type,99.28571428571429,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.01,cached,9,ship-deer,cross-type,99.71428571428571,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.01,cached,10,ship-bird,cross-type,99.28571428571429,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.01,cached,11,horse-ship,cross-type,99.42857142857143,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.01,cached,12,dog-ship,cross-type,99.57142857142857,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.01,cached,13,cat-dog,same-type,86.71428571428571,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.01,cached,14,cat-truck,cross-type,98.85714285714286,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.01,cached,15,bird-frog,same-type,97.0,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.01,cached,16,frog-bird,same-type,96.28571428571429,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.01,cached,17,horse-bird,same-type,98.71428571428571,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.01,cached,18,horse-truck,cross-type,99.42857142857143,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.01,cached,19,automobile-horse,cross-type,99.42857142857143,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.01,cached,20,horse-automobile,cross-type,99.85714285714286,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.01,cached,21,automobile-bird,cross-type,99.0,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.01,cached,22,bird-automobile,cross-type,99.85714285714286,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.01,cached,23,dog-ship,cross-type,99.71428571428571,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.01,cached,24,truck-deer,cross-type,99.0,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.01,cached,25,dog-automobile,cross-type,99.85714285714286,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.01,cached,26,ship-deer,cross-type,99.42857142857143,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.01,cached,27,deer-bird,same-type,95.14285714285714,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.01,cached,28,truck-bird,cross-type,99.42857142857143,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.01,cached,29,ship-frog,cross-type,99.28571428571429,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.1,cached,0,bird-ship,cross-type,99.14285714285714,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.1,cached,1,bird-truck,cross-type,99.42857142857143,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.1,cached,2,deer-automobile,cross-type,99.71428571428571,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.1,cached,3,dog-deer,same-type,97.71428571428571,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.1,cached,4,cat-ship,cross-type,99.57142857142857,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.1,cached,5,truck-dog,cross-type,99.71428571428571,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.1,cached,6,ship-automobile,same-type,98.85714285714286,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.1,cached,7,ship-dog,cross-type,100.0,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.1,cached,8,ship-frog,cross-type,99.14285714285714,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.1,cached,9,ship-deer,cross-type,99.57142857142857,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.1,cached,10,ship-bird,cross-type,99.42857142857143,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.1,cached,11,horse-ship,cross-type,99.57142857142857,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.1,cached,12,dog-ship,cross-type,99.57142857142857,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.1,cached,13,cat-dog,same-type,85.71428571428571,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.1,cached,14,cat-truck,cross-type,98.71428571428571,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.1,cached,15,bird-frog,same-type,96.57142857142857,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.1,cached,16,frog-bird,same-type,95.57142857142857,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.1,cached,17,horse-bird,same-type,98.0,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.1,cached,18,horse-truck,cross-type,99.42857142857143,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.1,cached,19,automobile-horse,cross-type,99.57142857142857,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.1,cached,20,horse-automobile,cross-type,99.85714285714286,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.1,cached,21,automobile-bird,cross-type,99.14285714285714,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.1,cached,22,bird-automobile,cross-type,100.0,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.1,cached,23,dog-ship,cross-type,99.71428571428571,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.1,cached,24,truck-deer,cross-type,99.14285714285714,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.1,cached,25,dog-automobile,cross-type,99.85714285714286,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.1,cached,26,ship-deer,cross-type,99.42857142857143,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.1,cached,27,deer-bird,same-type,94.71428571428572,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.1,cached,28,truck-bird,cross-type,99.57142857142857,,,Tesla T4
+C2-A ViT-Tiny + logreg C=0.1,cached,29,ship-frog,cross-type,99.42857142857143,,,Tesla T4
+C2-A ViT-Tiny + logreg C=1,cached,0,bird-ship,cross-type,99.0,,,Tesla T4
+C2-A ViT-Tiny + logreg C=1,cached,1,bird-truck,cross-type,99.28571428571429,,,Tesla T4
+C2-A ViT-Tiny + logreg C=1,cached,2,deer-automobile,cross-type,99.71428571428571,,,Tesla T4
+C2-A ViT-Tiny + logreg C=1,cached,3,dog-deer,same-type,97.57142857142857,,,Tesla T4
+C2-A ViT-Tiny + logreg C=1,cached,4,cat-ship,cross-type,99.42857142857143,,,Tesla T4
+C2-A ViT-Tiny + logreg C=1,cached,5,truck-dog,cross-type,99.71428571428571,,,Tesla T4
+C2-A ViT-Tiny + logreg C=1,cached,6,ship-automobile,same-type,98.57142857142858,,,Tesla T4
+C2-A ViT-Tiny + logreg C=1,cached,7,ship-dog,cross-type,99.85714285714286,,,Tesla T4
+C2-A ViT-Tiny + logreg C=1,cached,8,ship-frog,cross-type,99.14285714285714,,,Tesla T4
+C2-A ViT-Tiny + logreg C=1,cached,9,ship-deer,cross-type,99.42857142857143,,,Tesla T4
+C2-A ViT-Tiny + logreg C=1,cached,10,ship-bird,cross-type,99.42857142857143,,,Tesla T4
+C2-A ViT-Tiny + logreg C=1,cached,11,horse-ship,cross-type,99.57142857142857,,,Tesla T4
+C2-A ViT-Tiny + logreg C=1,cached,12,dog-ship,cross-type,99.57142857142857,,,Tesla T4
+C2-A ViT-Tiny + logreg C=1,cached,13,cat-dog,same-type,85.57142857142857,,,Tesla T4
+C2-A ViT-Tiny + logreg C=1,cached,14,cat-truck,cross-type,98.85714285714286,,,Tesla T4
+C2-A ViT-Tiny + logreg C=1,cached,15,bird-frog,same-type,96.0,,,Tesla T4
+C2-A ViT-Tiny + logreg C=1,cached,16,frog-bird,same-type,95.71428571428572,,,Tesla T4
+C2-A ViT-Tiny + logreg C=1,cached,17,horse-bird,same-type,97.71428571428571,,,Tesla T4
+C2-A ViT-Tiny + logreg C=1,cached,18,horse-truck,cross-type,99.42857142857143,,,Tesla T4
+C2-A ViT-Tiny + logreg C=1,cached,19,automobile-horse,cross-type,99.57142857142857,,,Tesla T4
+C2-A ViT-Tiny + logreg C=1,cached,20,horse-automobile,cross-type,99.85714285714286,,,Tesla T4
+C2-A ViT-Tiny + logreg C=1,cached,21,automobile-bird,cross-type,99.28571428571429,,,Tesla T4
+C2-A ViT-Tiny + logreg C=1,cached,22,bird-automobile,cross-type,100.0,,,Tesla T4
+C2-A ViT-Tiny + logreg C=1,cached,23,dog-ship,cross-type,99.71428571428571,,,Tesla T4
+C2-A ViT-Tiny + logreg C=1,cached,24,truck-deer,cross-type,99.0,,,Tesla T4
+C2-A ViT-Tiny + logreg C=1,cached,25,dog-automobile,cross-type,99.85714285714286,,,Tesla T4
+C2-A ViT-Tiny + logreg C=1,cached,26,ship-deer,cross-type,99.57142857142857,,,Tesla T4
+C2-A ViT-Tiny + logreg C=1,cached,27,deer-bird,same-type,94.0,,,Tesla T4
+C2-A ViT-Tiny + logreg C=1,cached,28,truck-bird,cross-type,99.57142857142857,,,Tesla T4
+C2-A ViT-Tiny + logreg C=1,cached,29,ship-frog,cross-type,99.42857142857143,,,Tesla T4
+C2-A ViT-Tiny + logreg C=10,cached,0,bird-ship,cross-type,99.0,,,Tesla T4
+C2-A ViT-Tiny + logreg C=10,cached,1,bird-truck,cross-type,99.28571428571429,,,Tesla T4
+C2-A ViT-Tiny + logreg C=10,cached,2,deer-automobile,cross-type,99.71428571428571,,,Tesla T4
+C2-A ViT-Tiny + logreg C=10,cached,3,dog-deer,same-type,96.85714285714285,,,Tesla T4
+C2-A ViT-Tiny + logreg C=10,cached,4,cat-ship,cross-type,99.28571428571429,,,Tesla T4
+C2-A ViT-Tiny + logreg C=10,cached,5,truck-dog,cross-type,99.71428571428571,,,Tesla T4
+C2-A ViT-Tiny + logreg C=10,cached,6,ship-automobile,same-type,98.42857142857143,,,Tesla T4
+C2-A ViT-Tiny + logreg C=10,cached,7,ship-dog,cross-type,99.85714285714286,,,Tesla T4
+C2-A ViT-Tiny + logreg C=10,cached,8,ship-frog,cross-type,99.28571428571429,,,Tesla T4
+C2-A ViT-Tiny + logreg C=10,cached,9,ship-deer,cross-type,99.42857142857143,,,Tesla T4
+C2-A ViT-Tiny + logreg C=10,cached,10,ship-bird,cross-type,99.42857142857143,,,Tesla T4
+C2-A ViT-Tiny + logreg C=10,cached,11,horse-ship,cross-type,99.57142857142857,,,Tesla T4
+C2-A ViT-Tiny + logreg C=10,cached,12,dog-ship,cross-type,99.57142857142857,,,Tesla T4
+C2-A ViT-Tiny + logreg C=10,cached,13,cat-dog,same-type,84.28571428571429,,,Tesla T4
+C2-A ViT-Tiny + logreg C=10,cached,14,cat-truck,cross-type,98.85714285714286,,,Tesla T4
+C2-A ViT-Tiny + logreg C=10,cached,15,bird-frog,same-type,95.57142857142857,,,Tesla T4
+C2-A ViT-Tiny + logreg C=10,cached,16,frog-bird,same-type,95.42857142857143,,,Tesla T4
+C2-A ViT-Tiny + logreg C=10,cached,17,horse-bird,same-type,97.71428571428571,,,Tesla T4
+C2-A ViT-Tiny + logreg C=10,cached,18,horse-truck,cross-type,99.28571428571429,,,Tesla T4
+C2-A ViT-Tiny + logreg C=10,cached,19,automobile-horse,cross-type,99.42857142857143,,,Tesla T4
+C2-A ViT-Tiny + logreg C=10,cached,20,horse-automobile,cross-type,99.85714285714286,,,Tesla T4
+C2-A ViT-Tiny + logreg C=10,cached,21,automobile-bird,cross-type,99.28571428571429,,,Tesla T4
+C2-A ViT-Tiny + logreg C=10,cached,22,bird-automobile,cross-type,100.0,,,Tesla T4
+C2-A ViT-Tiny + logreg C=10,cached,23,dog-ship,cross-type,99.57142857142857,,,Tesla T4
+C2-A ViT-Tiny + logreg C=10,cached,24,truck-deer,cross-type,98.85714285714286,,,Tesla T4
+C2-A ViT-Tiny + logreg C=10,cached,25,dog-automobile,cross-type,99.85714285714286,,,Tesla T4
+C2-A ViT-Tiny + logreg C=10,cached,26,ship-deer,cross-type,99.57142857142857,,,Tesla T4
+C2-A ViT-Tiny + logreg C=10,cached,27,deer-bird,same-type,93.14285714285714,,,Tesla T4
+C2-A ViT-Tiny + logreg C=10,cached,28,truck-bird,cross-type,99.57142857142857,,,Tesla T4
+C2-A ViT-Tiny + logreg C=10,cached,29,ship-frog,cross-type,99.42857142857143,,,Tesla T4
+C2-A ViT-Tiny + logreg C=100,cached,0,bird-ship,cross-type,99.0,,,Tesla T4
+C2-A ViT-Tiny + logreg C=100,cached,1,bird-truck,cross-type,99.28571428571429,,,Tesla T4
+C2-A ViT-Tiny + logreg C=100,cached,2,deer-automobile,cross-type,99.71428571428571,,,Tesla T4
+C2-A ViT-Tiny + logreg C=100,cached,3,dog-deer,same-type,96.85714285714285,,,Tesla T4
+C2-A ViT-Tiny + logreg C=100,cached,4,cat-ship,cross-type,99.28571428571429,,,Tesla T4
+C2-A ViT-Tiny + logreg C=100,cached,5,truck-dog,cross-type,99.71428571428571,,,Tesla T4
+C2-A ViT-Tiny + logreg C=100,cached,6,ship-automobile,same-type,97.85714285714285,,,Tesla T4
+C2-A ViT-Tiny + logreg C=100,cached,7,ship-dog,cross-type,99.85714285714286,,,Tesla T4
+C2-A ViT-Tiny + logreg C=100,cached,8,ship-frog,cross-type,99.28571428571429,,,Tesla T4
+C2-A ViT-Tiny + logreg C=100,cached,9,ship-deer,cross-type,99.42857142857143,,,Tesla T4
+C2-A ViT-Tiny + logreg C=100,cached,10,ship-bird,cross-type,99.42857142857143,,,Tesla T4
+C2-A ViT-Tiny + logreg C=100,cached,11,horse-ship,cross-type,99.42857142857143,,,Tesla T4
+C2-A ViT-Tiny + logreg C=100,cached,12,dog-ship,cross-type,99.57142857142857,,,Tesla T4
+C2-A ViT-Tiny + logreg C=100,cached,13,cat-dog,same-type,83.71428571428572,,,Tesla T4
+C2-A ViT-Tiny + logreg C=100,cached,14,cat-truck,cross-type,98.85714285714286,,,Tesla T4
+C2-A ViT-Tiny + logreg C=100,cached,15,bird-frog,same-type,95.42857142857143,,,Tesla T4
+C2-A ViT-Tiny + logreg C=100,cached,16,frog-bird,same-type,95.28571428571428,,,Tesla T4
+C2-A ViT-Tiny + logreg C=100,cached,17,horse-bird,same-type,97.14285714285714,,,Tesla T4
+C2-A ViT-Tiny + logreg C=100,cached,18,horse-truck,cross-type,99.0,,,Tesla T4
+C2-A ViT-Tiny + logreg C=100,cached,19,automobile-horse,cross-type,99.28571428571429,,,Tesla T4
+C2-A ViT-Tiny + logreg C=100,cached,20,horse-automobile,cross-type,99.85714285714286,,,Tesla T4
+C2-A ViT-Tiny + logreg C=100,cached,21,automobile-bird,cross-type,99.28571428571429,,,Tesla T4
+C2-A ViT-Tiny + logreg C=100,cached,22,bird-automobile,cross-type,99.85714285714286,,,Tesla T4
+C2-A ViT-Tiny + logreg C=100,cached,23,dog-ship,cross-type,99.57142857142857,,,Tesla T4
+C2-A ViT-Tiny + logreg C=100,cached,24,truck-deer,cross-type,98.85714285714286,,,Tesla T4
+C2-A ViT-Tiny + logreg C=100,cached,25,dog-automobile,cross-type,99.85714285714286,,,Tesla T4
+C2-A ViT-Tiny + logreg C=100,cached,26,ship-deer,cross-type,99.57142857142857,,,Tesla T4
+C2-A ViT-Tiny + logreg C=100,cached,27,deer-bird,same-type,92.42857142857143,,,Tesla T4
+C2-A ViT-Tiny + logreg C=100,cached,28,truck-bird,cross-type,99.57142857142857,,,Tesla T4
+C2-A ViT-Tiny + logreg C=100,cached,29,ship-frog,cross-type,99.42857142857143,,,Tesla T4
+C2-B FT last 0 blocks,end-to-end,0,bird-ship,cross-type,97.85714285714285,2.159870482000315,3.033135645713888,Tesla T4
+C2-B FT last 0 blocks,end-to-end,1,bird-truck,cross-type,97.85714285714285,1.847142176000034,3.194350569999967,Tesla T4
+C2-B FT last 0 blocks,end-to-end,2,deer-automobile,cross-type,99.0,2.287260640000113,2.9502711300002766,Tesla T4
+C2-B FT last 0 blocks,end-to-end,3,dog-deer,same-type,95.57142857142857,1.8798556010001448,2.954689127143086,Tesla T4
+C2-B FT last 0 blocks,end-to-end,4,cat-ship,cross-type,98.42857142857143,1.8440665719999743,2.9870385642854154,Tesla T4
+C2-B FT last 0 blocks,end-to-end,5,truck-dog,cross-type,98.42857142857143,2.1808227050000824,3.2896868000001893,Tesla T4
+C2-B FT last 0 blocks,end-to-end,6,ship-automobile,same-type,98.28571428571429,1.8283890440002324,2.971788311428359,Tesla T4
+C2-B FT last 0 blocks,end-to-end,7,ship-dog,cross-type,99.42857142857143,1.8375438580001173,2.9340993885710174,Tesla T4
+C2-B FT last 0 blocks,end-to-end,8,ship-frog,cross-type,99.14285714285714,2.0029733310002484,3.64495269285661,Tesla T4
+C2-B FT last 0 blocks,end-to-end,9,ship-deer,cross-type,98.0,1.846792858000299,2.9431819485710418,Tesla T4
+C2-B FT last 0 blocks,end-to-end,10,ship-bird,cross-type,97.85714285714285,1.8448852499996065,2.9550151957144926,Tesla T4
+C2-B FT last 0 blocks,end-to-end,11,horse-ship,cross-type,99.0,1.9576205280000067,3.7739727700000003,Tesla T4
+C2-B FT last 0 blocks,end-to-end,12,dog-ship,cross-type,98.42857142857143,1.9198391009999796,2.95880285428536,Tesla T4
+C2-B FT last 0 blocks,end-to-end,13,cat-dog,same-type,82.42857142857143,1.8576042929998948,2.942118527142676,Tesla T4
+C2-B FT last 0 blocks,end-to-end,14,cat-truck,cross-type,97.71428571428571,1.8715986629999861,3.6341760400000567,Tesla T4
+C2-B FT last 0 blocks,end-to-end,15,bird-frog,same-type,95.0,2.185054306999973,2.9601324457144074,Tesla T4
+C2-B FT last 0 blocks,end-to-end,16,frog-bird,same-type,94.71428571428572,1.8562080329998025,2.941399492857012,Tesla T4
+C2-B FT last 0 blocks,end-to-end,17,horse-bird,same-type,96.57142857142857,1.8557967910001025,3.378607554285346,Tesla T4
+C2-B FT last 0 blocks,end-to-end,18,horse-truck,cross-type,97.71428571428571,2.2318882690001374,2.936058442857237,Tesla T4
+C2-B FT last 0 blocks,end-to-end,19,automobile-horse,cross-type,98.85714285714286,1.8099509079997915,2.892421187142905,Tesla T4
+C2-B FT last 0 blocks,end-to-end,20,horse-automobile,cross-type,99.28571428571429,1.8544501950000267,3.0751506157139374,Tesla T4
+C2-B FT last 0 blocks,end-to-end,21,automobile-bird,cross-type,98.71428571428571,2.1905917190001674,3.1242943342853584,Tesla T4
+C2-B FT last 0 blocks,end-to-end,22,bird-automobile,cross-type,99.14285714285714,1.846477202999722,2.940618980000441,Tesla T4
+C2-B FT last 0 blocks,end-to-end,23,dog-ship,cross-type,98.85714285714286,1.8547900130001835,2.9530018971425824,Tesla T4
+C2-B FT last 0 blocks,end-to-end,24,truck-deer,cross-type,99.42857142857143,2.0130982229998153,3.5025378699999368,Tesla T4
+C2-B FT last 0 blocks,end-to-end,25,dog-automobile,cross-type,99.42857142857143,1.8829084979997788,3.002744844286229,Tesla T4
+C2-B FT last 0 blocks,end-to-end,26,ship-deer,cross-type,98.85714285714286,1.858161004000067,2.9693379171424437,Tesla T4
+C2-B FT last 0 blocks,end-to-end,27,deer-bird,same-type,93.14285714285714,2.0006430959997488,3.7965318442859695,Tesla T4
+C2-B FT last 0 blocks,end-to-end,28,truck-bird,cross-type,98.57142857142858,1.8608766469997136,2.9792382114289597,Tesla T4
+C2-B FT last 0 blocks,end-to-end,29,ship-frog,cross-type,98.71428571428571,1.844694550999975,2.953370758571379,Tesla T4
+C2-B FT last 2 blocks,end-to-end,0,bird-ship,cross-type,97.85714285714285,2.535958529999789,3.867740527143074,Tesla T4
+C2-B FT last 2 blocks,end-to-end,1,bird-truck,cross-type,98.14285714285714,2.390872561999913,2.9816056614286675,Tesla T4
+C2-B FT last 2 blocks,end-to-end,2,deer-automobile,cross-type,99.0,2.327888295000321,3.006530047142795,Tesla T4
+C2-B FT last 2 blocks,end-to-end,3,dog-deer,same-type,95.14285714285714,2.587535038000169,3.651014735714203,Tesla T4
+C2-B FT last 2 blocks,end-to-end,4,cat-ship,cross-type,98.57142857142858,2.382695840999986,2.9992671742859653,Tesla T4
+C2-B FT last 2 blocks,end-to-end,5,truck-dog,cross-type,98.71428571428571,2.3780283979999695,2.957151044285768,Tesla T4
+C2-B FT last 2 blocks,end-to-end,6,ship-automobile,same-type,99.0,2.7660117380000884,3.2299579199999635,Tesla T4
+C2-B FT last 2 blocks,end-to-end,7,ship-dog,cross-type,99.42857142857143,2.356471711999802,2.928199672857253,Tesla T4
+C2-B FT last 2 blocks,end-to-end,8,ship-frog,cross-type,99.28571428571429,2.3353470349998133,3.0831298485717133,Tesla T4
+C2-B FT last 2 blocks,end-to-end,9,ship-deer,cross-type,98.28571428571429,2.803599686000325,2.951303455713839,Tesla T4
+C2-B FT last 2 blocks,end-to-end,10,ship-bird,cross-type,98.42857142857143,2.32711400900007,2.9366740557140605,Tesla T4
+C2-B FT last 2 blocks,end-to-end,11,horse-ship,cross-type,98.28571428571429,2.335597673999928,3.3748838485715686,Tesla T4
+C2-B FT last 2 blocks,end-to-end,12,dog-ship,cross-type,98.71428571428571,2.713100695999856,2.9828802385717217,Tesla T4
+C2-B FT last 2 blocks,end-to-end,13,cat-dog,same-type,83.57142857142857,2.332814533000146,3.0019302942855575,Tesla T4
+C2-B FT last 2 blocks,end-to-end,14,cat-truck,cross-type,97.85714285714285,2.3120195530000274,3.8460932885709553,Tesla T4
+C2-B FT last 2 blocks,end-to-end,15,bird-frog,same-type,94.71428571428572,2.5979710339997837,3.012730122857517,Tesla T4
+C2-B FT last 2 blocks,end-to-end,16,frog-bird,same-type,94.14285714285714,2.328048456000033,2.962222919999736,Tesla T4
+C2-B FT last 2 blocks,end-to-end,17,horse-bird,same-type,96.42857142857143,2.4715022360001058,3.817830201428478,Tesla T4
+C2-B FT last 2 blocks,end-to-end,18,horse-truck,cross-type,98.28571428571429,2.363289970000096,2.9338251671431084,Tesla T4
+C2-B FT last 2 blocks,end-to-end,19,automobile-horse,cross-type,99.14285714285714,2.3341092739997293,2.948128484285917,Tesla T4
+C2-B FT last 2 blocks,end-to-end,20,horse-automobile,cross-type,99.42857142857143,2.5408180879999236,3.543261224285743,Tesla T4
+C2-B FT last 2 blocks,end-to-end,21,automobile-bird,cross-type,98.71428571428571,2.3315509420003764,2.917157265713805,Tesla T4
+C2-B FT last 2 blocks,end-to-end,22,bird-automobile,cross-type,99.42857142857143,2.313742358000127,2.9502684742854917,Tesla T4
+C2-B FT last 2 blocks,end-to-end,23,dog-ship,cross-type,99.0,2.676190112000313,3.2635925899999814,Tesla T4
+C2-B FT last 2 blocks,end-to-end,24,truck-deer,cross-type,99.28571428571429,2.3206410939997113,2.973936270000195,Tesla T4
+C2-B FT last 2 blocks,end-to-end,25,dog-automobile,cross-type,99.42857142857143,2.3418884470002013,3.0685385814285837,Tesla T4
+C2-B FT last 2 blocks,end-to-end,26,ship-deer,cross-type,99.14285714285714,2.8633781879998423,2.990336887143193,Tesla T4
+C2-B FT last 2 blocks,end-to-end,27,deer-bird,same-type,93.28571428571428,2.3173768550000204,2.9288926271426265,Tesla T4
+C2-B FT last 2 blocks,end-to-end,28,truck-bird,cross-type,98.71428571428571,2.3229102370000874,3.355980395714531,Tesla T4
+C2-B FT last 2 blocks,end-to-end,29,ship-frog,cross-type,99.0,2.7194009259997074,2.9537069685712987,Tesla T4
+C2-B FT last 4 blocks,end-to-end,0,bird-ship,cross-type,98.14285714285714,2.8289567159999933,2.9848779471428446,Tesla T4
+C2-B FT last 4 blocks,end-to-end,1,bird-truck,cross-type,98.14285714285714,2.939066745999753,3.7471997785717446,Tesla T4
+C2-B FT last 4 blocks,end-to-end,2,deer-automobile,cross-type,99.42857142857143,2.829275558000063,2.9390399342855744,Tesla T4
+C2-B FT last 4 blocks,end-to-end,3,dog-deer,same-type,95.14285714285714,2.8201919660000385,3.010588228571578,Tesla T4
+C2-B FT last 4 blocks,end-to-end,4,cat-ship,cross-type,98.85714285714286,3.3521918110000115,2.949152614286114,Tesla T4
+C2-B FT last 4 blocks,end-to-end,5,truck-dog,cross-type,99.42857142857143,2.824806261000049,2.9264378985713586,Tesla T4
+C2-B FT last 4 blocks,end-to-end,6,ship-automobile,same-type,98.57142857142858,2.8572284790002414,3.8530919499999072,Tesla T4
+C2-B FT last 4 blocks,end-to-end,7,ship-dog,cross-type,99.57142857142857,2.922017693000271,2.9663869957143367,Tesla T4
+C2-B FT last 4 blocks,end-to-end,8,ship-frog,cross-type,99.14285714285714,2.817000825999912,2.9225930271429337,Tesla T4
+C2-B FT last 4 blocks,end-to-end,9,ship-deer,cross-type,98.14285714285714,3.2814361240002654,3.0790045628568157,Tesla T4
+C2-B FT last 4 blocks,end-to-end,10,ship-bird,cross-type,99.0,2.8285505419999026,2.930166825714358,Tesla T4
+C2-B FT last 4 blocks,end-to-end,11,horse-ship,cross-type,98.42857142857143,2.814223476999814,3.7413802557141804,Tesla T4
+C2-B FT last 4 blocks,end-to-end,12,dog-ship,cross-type,98.85714285714286,3.0701337649998095,2.9984502785717786,Tesla T4
+C2-B FT last 4 blocks,end-to-end,13,cat-dog,same-type,84.14285714285714,2.8037047769998935,2.918343721428625,Tesla T4
+C2-B FT last 4 blocks,end-to-end,14,cat-truck,cross-type,97.71428571428571,3.138938097999926,3.2867904085716355,Tesla T4
+C2-B FT last 4 blocks,end-to-end,15,bird-frog,same-type,95.0,2.8461301449997336,2.9511936542862065,Tesla T4
+C2-B FT last 4 blocks,end-to-end,16,frog-bird,same-type,94.42857142857143,2.7995454370002335,3.582141437142517,Tesla T4
+C2-B FT last 4 blocks,end-to-end,17,horse-bird,same-type,96.57142857142857,3.1574972890002755,2.9316886728572302,Tesla T4
+C2-B FT last 4 blocks,end-to-end,18,horse-truck,cross-type,98.28571428571429,2.808360700999856,2.9486980314283886,Tesla T4
+C2-B FT last 4 blocks,end-to-end,19,automobile-horse,cross-type,99.42857142857143,3.0494216230003985,3.4416914099996836,Tesla T4
+C2-B FT last 4 blocks,end-to-end,20,horse-automobile,cross-type,99.42857142857143,2.822746191999613,2.9680303714290597,Tesla T4
+C2-B FT last 4 blocks,end-to-end,21,automobile-bird,cross-type,99.0,2.8119455279997965,3.3805649814290257,Tesla T4
+C2-B FT last 4 blocks,end-to-end,22,bird-automobile,cross-type,99.57142857142857,3.23498648199984,2.9844074271425467,Tesla T4
+C2-B FT last 4 blocks,end-to-end,23,dog-ship,cross-type,99.42857142857143,2.8463408880002135,2.963218284285176,Tesla T4
+C2-B FT last 4 blocks,end-to-end,24,truck-deer,cross-type,99.28571428571429,3.041344879999997,3.63708896999989,Tesla T4
+C2-B FT last 4 blocks,end-to-end,25,dog-automobile,cross-type,99.42857142857143,2.8412175560001742,2.929281731428221,Tesla T4
+C2-B FT last 4 blocks,end-to-end,26,ship-deer,cross-type,99.0,2.8823520430000826,3.329475008571795,Tesla T4
+C2-B FT last 4 blocks,end-to-end,27,deer-bird,same-type,92.57142857142857,3.3743393489999107,2.9946889885715273,Tesla T4
+C2-B FT last 4 blocks,end-to-end,28,truck-bird,cross-type,98.71428571428571,2.8467226309999205,3.0300157457142114,Tesla T4
+C2-B FT last 4 blocks,end-to-end,29,ship-frog,cross-type,99.14285714285714,2.9924353569999766,3.8660515042855486,Tesla T4
+C2-B FT last 12 blocks,end-to-end,0,bird-ship,cross-type,98.57142857142858,4.9203930479998235,3.0004960071430884,Tesla T4
+C2-B FT last 12 blocks,end-to-end,1,bird-truck,cross-type,97.85714285714285,5.1242479020002065,3.2316434442860293,Tesla T4
+C2-B FT last 12 blocks,end-to-end,2,deer-automobile,cross-type,99.0,4.835757823000222,2.9976159485711054,Tesla T4
+C2-B FT last 12 blocks,end-to-end,3,dog-deer,same-type,96.57142857142857,5.311489779000112,2.996967327143076,Tesla T4
+C2-B FT last 12 blocks,end-to-end,4,cat-ship,cross-type,98.0,4.840832417000001,2.9752896900000843,Tesla T4
+C2-B FT last 12 blocks,end-to-end,5,truck-dog,cross-type,99.85714285714286,5.270747570000367,2.9639768999998393,Tesla T4
+C2-B FT last 12 blocks,end-to-end,6,ship-automobile,same-type,98.28571428571429,4.785032640000281,3.467220625713838,Tesla T4
+C2-B FT last 12 blocks,end-to-end,7,ship-dog,cross-type,99.57142857142857,5.205828125000153,2.9986614485713807,Tesla T4
+C2-B FT last 12 blocks,end-to-end,8,ship-frog,cross-type,99.57142857142857,4.937395019000178,3.9332023999999626,Tesla T4
+C2-B FT last 12 blocks,end-to-end,9,ship-deer,cross-type,99.14285714285714,4.896892931000366,2.95358300999981,Tesla T4
+C2-B FT last 12 blocks,end-to-end,10,ship-bird,cross-type,98.85714285714286,5.13275181500012,3.429616217142341,Tesla T4
+C2-B FT last 12 blocks,end-to-end,11,horse-ship,cross-type,98.85714285714286,4.834958147999714,3.046830931428823,Tesla T4
+C2-B FT last 12 blocks,end-to-end,12,dog-ship,cross-type,98.71428571428571,5.341102779000266,3.008257695714097,Tesla T4
+C2-B FT last 12 blocks,end-to-end,13,cat-dog,same-type,86.14285714285714,4.834069211000042,2.962122792857502,Tesla T4
+C2-B FT last 12 blocks,end-to-end,14,cat-truck,cross-type,98.57142857142858,5.193009145999895,2.9577172642861376,Tesla T4
+C2-B FT last 12 blocks,end-to-end,15,bird-frog,same-type,96.14285714285714,4.838670003000061,3.157127562856528,Tesla T4
+C2-B FT last 12 blocks,end-to-end,16,frog-bird,same-type,94.42857142857143,5.1763858859999345,2.968809514285827,Tesla T4
+C2-B FT last 12 blocks,end-to-end,17,horse-bird,same-type,96.42857142857143,4.80548852100037,3.696966634285153,Tesla T4
+C2-B FT last 12 blocks,end-to-end,18,horse-truck,cross-type,99.0,5.0357093940001505,2.978091272856805,Tesla T4
+C2-B FT last 12 blocks,end-to-end,19,automobile-horse,cross-type,99.57142857142857,4.946800674999849,3.740995130000166,Tesla T4
+C2-B FT last 12 blocks,end-to-end,20,horse-automobile,cross-type,99.42857142857143,4.87822439699994,2.938887585714188,Tesla T4
+C2-B FT last 12 blocks,end-to-end,21,automobile-bird,cross-type,98.71428571428571,5.112261147999561,3.2241056985718126,Tesla T4
+C2-B FT last 12 blocks,end-to-end,22,bird-automobile,cross-type,99.57142857142857,4.800218508999933,2.9646945471430235,Tesla T4
+C2-B FT last 12 blocks,end-to-end,23,dog-ship,cross-type,99.85714285714286,5.217863469999884,2.9848220642861634,Tesla T4
+C2-B FT last 12 blocks,end-to-end,24,truck-deer,cross-type,98.85714285714286,4.776066029000049,2.947391604285648,Tesla T4
+C2-B FT last 12 blocks,end-to-end,25,dog-automobile,cross-type,99.57142857142857,5.161692732999654,2.9256621585714777,Tesla T4
+C2-B FT last 12 blocks,end-to-end,26,ship-deer,cross-type,99.57142857142857,4.795090993000031,3.2242928157139823,Tesla T4
+C2-B FT last 12 blocks,end-to-end,27,deer-bird,same-type,92.57142857142857,5.154328798000279,2.9170732714283076,Tesla T4
+C2-B FT last 12 blocks,end-to-end,28,truck-bird,cross-type,99.14285714285714,4.758227798999997,3.6929232471428413,Tesla T4
+C2-B FT last 12 blocks,end-to-end,29,ship-frog,cross-type,99.57142857142857,4.956708802999856,2.933031135714503,Tesla T4
+C2-B LP-FT last 2 blocks,end-to-end,0,bird-ship,cross-type,99.28571428571429,3.0878677210002934,3.4921635742856387,Tesla T4
+C2-B LP-FT last 2 blocks,end-to-end,1,bird-truck,cross-type,99.28571428571429,3.6749809890002325,2.947721132856844,Tesla T4
+C2-B LP-FT last 2 blocks,end-to-end,2,deer-automobile,cross-type,99.71428571428571,3.075047507000363,2.9097151985713157,Tesla T4
+C2-B LP-FT last 2 blocks,end-to-end,3,dog-deer,same-type,97.71428571428571,3.6542843669999456,3.102865044285344,Tesla T4
+C2-B LP-FT last 2 blocks,end-to-end,4,cat-ship,cross-type,99.28571428571429,3.1098619879999205,2.9858546985711394,Tesla T4
+C2-B LP-FT last 2 blocks,end-to-end,5,truck-dog,cross-type,100.0,3.1577451610000935,3.947450305714223,Tesla T4
+C2-B LP-FT last 2 blocks,end-to-end,6,ship-automobile,same-type,98.71428571428571,3.249925962999896,3.023645282857095,Tesla T4
+C2-B LP-FT last 2 blocks,end-to-end,7,ship-dog,cross-type,100.0,3.1634413790002327,3.037669404285615,Tesla T4
+C2-B LP-FT last 2 blocks,end-to-end,8,ship-frog,cross-type,99.42857142857143,4.4134302830002525,2.9839775085715052,Tesla T4
+C2-B LP-FT last 2 blocks,end-to-end,9,ship-deer,cross-type,99.42857142857143,3.148820094000257,2.948859310000184,Tesla T4
+C2-B LP-FT last 2 blocks,end-to-end,10,ship-bird,cross-type,99.57142857142857,3.4066099679998842,3.268790319999815,Tesla T4
+C2-B LP-FT last 2 blocks,end-to-end,11,horse-ship,cross-type,99.42857142857143,3.1321102029996837,2.955273298571878,Tesla T4
+C2-B LP-FT last 2 blocks,end-to-end,12,dog-ship,cross-type,99.42857142857143,3.112018075999913,3.7822795114288965,Tesla T4
+C2-B LP-FT last 2 blocks,end-to-end,13,cat-dog,same-type,80.28571428571428,3.421603403000063,2.9850675999997685,Tesla T4
+C2-B LP-FT last 2 blocks,end-to-end,14,cat-truck,cross-type,99.14285714285714,3.1524746199997935,2.976986558571428,Tesla T4
+C2-B LP-FT last 2 blocks,end-to-end,15,bird-frog,same-type,96.85714285714285,4.2184365149996665,2.979458751428865,Tesla T4
+C2-B LP-FT last 2 blocks,end-to-end,16,frog-bird,same-type,95.71428571428572,3.1677785589999985,2.981786039999861,Tesla T4
+C2-B LP-FT last 2 blocks,end-to-end,17,horse-bird,same-type,97.14285714285714,3.385124239000106,3.5364264714287077,Tesla T4
+C2-B LP-FT last 2 blocks,end-to-end,18,horse-truck,cross-type,98.57142857142858,3.1166348149999976,2.9678116285711957,Tesla T4
+C2-B LP-FT last 2 blocks,end-to-end,19,automobile-horse,cross-type,99.71428571428571,3.120740165999905,3.4741964557146536,Tesla T4
+C2-B LP-FT last 2 blocks,end-to-end,20,horse-automobile,cross-type,99.71428571428571,3.8685626319997937,3.0062156771431807,Tesla T4
+C2-B LP-FT last 2 blocks,end-to-end,21,automobile-bird,cross-type,99.42857142857143,3.1310760249998566,2.932533021428623,Tesla T4
+C2-B LP-FT last 2 blocks,end-to-end,22,bird-automobile,cross-type,99.85714285714286,3.653729769000165,3.05975853428598,Tesla T4
+C2-B LP-FT last 2 blocks,end-to-end,23,dog-ship,cross-type,99.85714285714286,3.1636908290001884,2.9438100728566496,Tesla T4
+C2-B LP-FT last 2 blocks,end-to-end,24,truck-deer,cross-type,99.57142857142857,3.248606124000162,3.8304841314285505,Tesla T4
+C2-B LP-FT last 2 blocks,end-to-end,25,dog-automobile,cross-type,100.0,3.2781037489999107,2.9627165271429994,Tesla T4
+C2-B LP-FT last 2 blocks,end-to-end,26,ship-deer,cross-type,99.0,3.18901589699999,3.133001349999956,Tesla T4
+C2-B LP-FT last 2 blocks,end-to-end,27,deer-bird,same-type,93.57142857142857,4.326432890999968,2.945468819999795,Tesla T4
+C2-B LP-FT last 2 blocks,end-to-end,28,truck-bird,cross-type,99.42857142857143,3.12699766500009,3.007410022857065,Tesla T4
+C2-B LP-FT last 2 blocks,end-to-end,29,ship-frog,cross-type,100.0,3.422642057000303,3.2623666185710527,Tesla T4
+C2-B LP-FT last 12 blocks,end-to-end,0,bird-ship,cross-type,99.57142857142857,5.628656805999981,3.0015529542853465,Tesla T4
+C2-B LP-FT last 12 blocks,end-to-end,1,bird-truck,cross-type,99.57142857142857,6.2562680989999535,2.954454288571599,Tesla T4
+C2-B LP-FT last 12 blocks,end-to-end,2,deer-automobile,cross-type,100.0,5.594843569000204,3.7503000385712375,Tesla T4
+C2-B LP-FT last 12 blocks,end-to-end,3,dog-deer,same-type,98.71428571428571,5.679515655000159,2.9665239328570743,Tesla T4
+C2-B LP-FT last 12 blocks,end-to-end,4,cat-ship,cross-type,99.71428571428571,5.8738132840003345,2.9242353899995317,Tesla T4
+C2-B LP-FT last 12 blocks,end-to-end,5,truck-dog,cross-type,100.0,5.497061614999893,2.908158877142861,Tesla T4
+C2-B LP-FT last 12 blocks,end-to-end,6,ship-automobile,same-type,99.0,6.418067417000202,2.9143158914283567,Tesla T4
+C2-B LP-FT last 12 blocks,end-to-end,7,ship-dog,cross-type,99.85714285714286,5.55493100800004,3.8042930957141965,Tesla T4
+C2-B LP-FT last 12 blocks,end-to-end,8,ship-frog,cross-type,99.71428571428571,5.63850939599979,2.941255147143238,Tesla T4
+C2-B LP-FT last 12 blocks,end-to-end,9,ship-deer,cross-type,99.85714285714286,5.916268621000199,2.959774512857101,Tesla T4
+C2-B LP-FT last 12 blocks,end-to-end,10,ship-bird,cross-type,100.0,5.529433131000133,2.9907195928574635,Tesla T4
+C2-B LP-FT last 12 blocks,end-to-end,11,horse-ship,cross-type,99.85714285714286,7.007131118999951,2.9713275257141243,Tesla T4
+C2-B LP-FT last 12 blocks,end-to-end,12,dog-ship,cross-type,99.71428571428571,5.794644227999925,3.4480289857141804,Tesla T4
+C2-B LP-FT last 12 blocks,end-to-end,13,cat-dog,same-type,84.0,5.552426053999625,2.908788280000018,Tesla T4
+C2-B LP-FT last 12 blocks,end-to-end,14,cat-truck,cross-type,99.85714285714286,5.933087651999813,2.9293154714287084,Tesla T4
+C2-B LP-FT last 12 blocks,end-to-end,15,bird-frog,same-type,98.28571428571429,5.597840281000117,3.4655964314281715,Tesla T4
+C2-B LP-FT last 12 blocks,end-to-end,16,frog-bird,same-type,98.71428571428571,6.207254150999688,2.973363580000036,Tesla T4
+C2-B LP-FT last 12 blocks,end-to-end,17,horse-bird,same-type,98.42857142857143,5.8309397250000075,3.07059257857158,Tesla T4
+C2-B LP-FT last 12 blocks,end-to-end,18,horse-truck,cross-type,99.28571428571429,5.53226368300011,2.9051646985713626,Tesla T4
+C2-B LP-FT last 12 blocks,end-to-end,19,automobile-horse,cross-type,100.0,6.006757970999843,2.9978863242857705,Tesla T4
+C2-B LP-FT last 12 blocks,end-to-end,20,horse-automobile,cross-type,100.0,5.529094968999743,3.7110132242859044,Tesla T4
+C2-B LP-FT last 12 blocks,end-to-end,21,automobile-bird,cross-type,99.85714285714286,5.815432616999715,2.9345424414285453,Tesla T4
+C2-B LP-FT last 12 blocks,end-to-end,22,bird-automobile,cross-type,100.0,5.829832898000404,3.057558909999898,Tesla T4
+C2-B LP-FT last 12 blocks,end-to-end,23,dog-ship,cross-type,100.0,5.548756768000203,2.910435758571371,Tesla T4
+C2-B LP-FT last 12 blocks,end-to-end,24,truck-deer,cross-type,100.0,6.877923279999777,2.9667355614291018,Tesla T4
+C2-B LP-FT last 12 blocks,end-to-end,25,dog-automobile,cross-type,100.0,5.582848190999812,3.8005871028573375,Tesla T4
+C2-B LP-FT last 12 blocks,end-to-end,26,ship-deer,cross-type,98.85714285714286,5.496144436999657,2.9352562000004974,Tesla T4
+C2-B LP-FT last 12 blocks,end-to-end,27,deer-bird,same-type,96.14285714285714,5.886520197999744,2.928526871428403,Tesla T4
+C2-B LP-FT last 12 blocks,end-to-end,28,truck-bird,cross-type,99.71428571428571,5.498817276999944,2.937187177143252,Tesla T4
+C2-B LP-FT last 12 blocks,end-to-end,29,ship-frog,cross-type,100.0,6.845301639000354,2.9648203971425704,Tesla T4
+"C2-B FT last 2 blocks, 60 epochs",end-to-end,0,bird-ship,cross-type,98.0,4.307506637999722,3.8270607499998732,Tesla T4
+"C2-B FT last 2 blocks, 60 epochs",end-to-end,1,bird-truck,cross-type,98.28571428571429,4.404605922999963,2.9638801585718153,Tesla T4
+"C2-B FT last 2 blocks, 60 epochs",end-to-end,2,deer-automobile,cross-type,99.14285714285714,4.357723832999909,3.8391176185716955,Tesla T4
+"C2-B FT last 2 blocks, 60 epochs",end-to-end,3,dog-deer,same-type,95.0,4.327862535999884,2.964421678571593,Tesla T4
+"C2-B FT last 2 blocks, 60 epochs",end-to-end,4,cat-ship,cross-type,98.71428571428571,4.423920088000159,3.7551634085710766,Tesla T4
+"C2-B FT last 2 blocks, 60 epochs",end-to-end,5,truck-dog,cross-type,99.0,4.277337066999735,2.9467735914288693,Tesla T4
+"C2-B FT last 2 blocks, 60 epochs",end-to-end,6,ship-automobile,same-type,98.71428571428571,4.352135209000153,3.6841043971428786,Tesla T4
+"C2-B FT last 2 blocks, 60 epochs",end-to-end,7,ship-dog,cross-type,99.71428571428571,4.226339714000005,2.9062452885714913,Tesla T4
+"C2-B FT last 2 blocks, 60 epochs",end-to-end,8,ship-frog,cross-type,99.14285714285714,4.348040270000183,3.732705995714371,Tesla T4
+"C2-B FT last 2 blocks, 60 epochs",end-to-end,9,ship-deer,cross-type,98.42857142857143,4.262983611999971,2.9315408000002208,Tesla T4
+"C2-B FT last 2 blocks, 60 epochs",end-to-end,10,ship-bird,cross-type,98.85714285714286,4.402781942999809,3.659368292857315,Tesla T4
+"C2-B FT last 2 blocks, 60 epochs",end-to-end,11,horse-ship,cross-type,98.57142857142858,4.243131339999763,2.9369072514288876,Tesla T4
+"C2-B FT last 2 blocks, 60 epochs",end-to-end,12,dog-ship,cross-type,99.0,4.421252430000095,3.597985301428577,Tesla T4
+"C2-B FT last 2 blocks, 60 epochs",end-to-end,13,cat-dog,same-type,83.42857142857143,4.232863344999714,2.952877597142885,Tesla T4
+"C2-B FT last 2 blocks, 60 epochs",end-to-end,14,cat-truck,cross-type,98.14285714285714,4.426894380000249,3.544819032856919,Tesla T4
+"C2-B FT last 2 blocks, 60 epochs",end-to-end,15,bird-frog,same-type,94.85714285714286,4.230272765999871,2.9104239542857613,Tesla T4
+"C2-B FT last 2 blocks, 60 epochs",end-to-end,16,frog-bird,same-type,94.57142857142857,4.47638030600001,3.5475162542856458,Tesla T4
+"C2-B FT last 2 blocks, 60 epochs",end-to-end,17,horse-bird,same-type,96.28571428571429,4.205729662000067,2.864535188571478,Tesla T4
+"C2-B FT last 2 blocks, 60 epochs",end-to-end,18,horse-truck,cross-type,98.28571428571429,4.4667428379998455,3.571982788571404,Tesla T4
+"C2-B FT last 2 blocks, 60 epochs",end-to-end,19,automobile-horse,cross-type,99.0,4.248894267999731,2.934415271428666,Tesla T4
+"C2-B FT last 2 blocks, 60 epochs",end-to-end,20,horse-automobile,cross-type,99.42857142857143,4.39242736999995,3.465647855714451,Tesla T4
+"C2-B FT last 2 blocks, 60 epochs",end-to-end,21,automobile-bird,cross-type,99.0,4.2092232260001765,2.89814814714256,Tesla T4
+"C2-B FT last 2 blocks, 60 epochs",end-to-end,22,bird-automobile,cross-type,99.28571428571429,4.425277248999919,3.495995998571613,Tesla T4
+"C2-B FT last 2 blocks, 60 epochs",end-to-end,23,dog-ship,cross-type,99.28571428571429,4.242550583999673,2.927310352857343,Tesla T4
+"C2-B FT last 2 blocks, 60 epochs",end-to-end,24,truck-deer,cross-type,99.28571428571429,4.421082709000075,3.4258920042858727,Tesla T4
+"C2-B FT last 2 blocks, 60 epochs",end-to-end,25,dog-automobile,cross-type,99.14285714285714,4.266829275999953,2.9855624271431225,Tesla T4
+"C2-B FT last 2 blocks, 60 epochs",end-to-end,26,ship-deer,cross-type,98.85714285714286,4.441761325000243,3.459872868571178,Tesla T4
+"C2-B FT last 2 blocks, 60 epochs",end-to-end,27,deer-bird,same-type,92.28571428571428,4.2323068379996585,2.9638432500002767,Tesla T4
+"C2-B FT last 2 blocks, 60 epochs",end-to-end,28,truck-bird,cross-type,98.71428571428571,4.469075860999965,3.4466486585714455,Tesla T4
+"C2-B FT last 2 blocks, 60 epochs",end-to-end,29,ship-frog,cross-type,99.14285714285714,4.25787507799987,2.958083859999923,Tesla T4
+"C2-B FT last 2 blocks, backbone lr 2e-4",end-to-end,0,bird-ship,cross-type,98.0,2.321331759000259,3.7082331985714387,Tesla T4
+"C2-B FT last 2 blocks, backbone lr 2e-4",end-to-end,1,bird-truck,cross-type,98.71428571428571,2.547165815000426,2.952319649999871,Tesla T4
+"C2-B FT last 2 blocks, backbone lr 2e-4",end-to-end,2,deer-automobile,cross-type,99.57142857142857,2.298539403000177,2.8955160771426693,Tesla T4
+"C2-B FT last 2 blocks, backbone lr 2e-4",end-to-end,3,dog-deer,same-type,95.71428571428572,2.40495332699993,3.821770787143188,Tesla T4
+"C2-B FT last 2 blocks, backbone lr 2e-4",end-to-end,4,cat-ship,cross-type,99.0,2.3584715649999453,2.9020217128572767,Tesla T4
+"C2-B FT last 2 blocks, backbone lr 2e-4",end-to-end,5,truck-dog,cross-type,99.28571428571429,2.3097851590000573,2.916251197142888,Tesla T4
+"C2-B FT last 2 blocks, backbone lr 2e-4",end-to-end,6,ship-automobile,same-type,98.85714285714286,2.5375161320002917,3.5924389885713026,Tesla T4
+"C2-B FT last 2 blocks, backbone lr 2e-4",end-to-end,7,ship-dog,cross-type,99.71428571428571,2.31913607100023,2.923821331428371,Tesla T4
+"C2-B FT last 2 blocks, backbone lr 2e-4",end-to-end,8,ship-frog,cross-type,99.14285714285714,2.32892701999981,2.8956397600001895,Tesla T4
+"C2-B FT last 2 blocks, backbone lr 2e-4",end-to-end,9,ship-deer,cross-type,98.57142857142858,2.551529778999793,3.247439378571601,Tesla T4
+"C2-B FT last 2 blocks, backbone lr 2e-4",end-to-end,10,ship-bird,cross-type,99.0,2.3394539809996786,2.921033912856988,Tesla T4
+"C2-B FT last 2 blocks, backbone lr 2e-4",end-to-end,11,horse-ship,cross-type,98.42857142857143,2.33068883299984,2.924857480000225,Tesla T4
+"C2-B FT last 2 blocks, backbone lr 2e-4",end-to-end,12,dog-ship,cross-type,98.85714285714286,2.790922896000211,3.0122147014286123,Tesla T4
+"C2-B FT last 2 blocks, backbone lr 2e-4",end-to-end,13,cat-dog,same-type,84.42857142857143,2.308688331000212,2.896775348570892,Tesla T4
+"C2-B FT last 2 blocks, backbone lr 2e-4",end-to-end,14,cat-truck,cross-type,98.28571428571429,2.310295451999991,3.1562079342854434,Tesla T4
+"C2-B FT last 2 blocks, backbone lr 2e-4",end-to-end,15,bird-frog,same-type,95.14285714285714,2.6971062849997907,2.944483152857304,Tesla T4
+"C2-B FT last 2 blocks, backbone lr 2e-4",end-to-end,16,frog-bird,same-type,94.57142857142857,2.3134583900000507,2.889522284285704,Tesla T4
+"C2-B FT last 2 blocks, backbone lr 2e-4",end-to-end,17,horse-bird,same-type,96.57142857142857,2.322621125000296,3.5018517871425763,Tesla T4
+"C2-B FT last 2 blocks, backbone lr 2e-4",end-to-end,18,horse-truck,cross-type,98.14285714285714,2.5972924300003797,2.8866618414284466,Tesla T4
+"C2-B FT last 2 blocks, backbone lr 2e-4",end-to-end,19,automobile-horse,cross-type,99.42857142857143,2.310437849000209,2.9362068814283964,Tesla T4
+"C2-B FT last 2 blocks, backbone lr 2e-4",end-to-end,20,horse-automobile,cross-type,99.57142857142857,2.328301187999841,3.819631637143175,Tesla T4
+"C2-B FT last 2 blocks, backbone lr 2e-4",end-to-end,21,automobile-bird,cross-type,99.14285714285714,2.4879408599999806,2.8983171399996928,Tesla T4
+"C2-B FT last 2 blocks, backbone lr 2e-4",end-to-end,22,bird-automobile,cross-type,99.57142857142857,2.3353753309997956,2.981345405714819,Tesla T4
+"C2-B FT last 2 blocks, backbone lr 2e-4",end-to-end,23,dog-ship,cross-type,99.42857142857143,2.4911197050000737,3.704015499999644,Tesla T4
+"C2-B FT last 2 blocks, backbone lr 2e-4",end-to-end,24,truck-deer,cross-type,99.42857142857143,2.3280194710000615,2.9319560628573527,Tesla T4
+"C2-B FT last 2 blocks, backbone lr 2e-4",end-to-end,25,dog-automobile,cross-type,99.42857142857143,2.3259459410001,2.941253335714334,Tesla T4
+"C2-B FT last 2 blocks, backbone lr 2e-4",end-to-end,26,ship-deer,cross-type,99.14285714285714,2.527699775000201,3.4279225957139454,Tesla T4
+"C2-B FT last 2 blocks, backbone lr 2e-4",end-to-end,27,deer-bird,same-type,93.0,2.319044882000071,2.900586087143243,Tesla T4
+"C2-B FT last 2 blocks, backbone lr 2e-4",end-to-end,28,truck-bird,cross-type,98.71428571428571,2.3192969729998367,2.9273606428575607,Tesla T4
+"C2-B FT last 2 blocks, backbone lr 2e-4",end-to-end,29,ship-frog,cross-type,99.28571428571429,2.809325872000045,3.1678109914283987,Tesla T4
+"C2-B FT last 2 blocks, no augmentation",end-to-end,0,bird-ship,cross-type,97.28571428571429,2.249387236000075,2.925551369999734,Tesla T4
+"C2-B FT last 2 blocks, no augmentation",end-to-end,1,bird-truck,cross-type,98.0,2.2292007629998807,2.981509374286101,Tesla T4
+"C2-B FT last 2 blocks, no augmentation",end-to-end,2,deer-automobile,cross-type,98.85714285714286,2.639970840999922,2.8924171000003946,Tesla T4
+"C2-B FT last 2 blocks, no augmentation",end-to-end,3,dog-deer,same-type,95.42857142857143,2.2192852110001695,2.9106559100000595,Tesla T4
+"C2-B FT last 2 blocks, no augmentation",end-to-end,4,cat-ship,cross-type,98.57142857142858,2.228443625000182,3.117281269999564,Tesla T4
+"C2-B FT last 2 blocks, no augmentation",end-to-end,5,truck-dog,cross-type,97.85714285714285,2.6072820780000256,2.9061887942862086,Tesla T4
+"C2-B FT last 2 blocks, no augmentation",end-to-end,6,ship-automobile,same-type,98.0,2.228682349000337,2.878437610000089,Tesla T4
+"C2-B FT last 2 blocks, no augmentation",end-to-end,7,ship-dog,cross-type,99.42857142857143,2.210167459999866,3.2578867399999063,Tesla T4
+"C2-B FT last 2 blocks, no augmentation",end-to-end,8,ship-frog,cross-type,99.14285714285714,2.6038020460000553,2.9536557728572785,Tesla T4
+"C2-B FT last 2 blocks, no augmentation",end-to-end,9,ship-deer,cross-type,97.85714285714285,2.233302452999851,2.925346457142431,Tesla T4
+"C2-B FT last 2 blocks, no augmentation",end-to-end,10,ship-bird,cross-type,98.14285714285714,2.265084898999703,3.494408590000343,Tesla T4
+"C2-B FT last 2 blocks, no augmentation",end-to-end,11,horse-ship,cross-type,98.42857142857143,2.5360908120001113,2.9501653214278383,Tesla T4
+"C2-B FT last 2 blocks, no augmentation",end-to-end,12,dog-ship,cross-type,98.85714285714286,2.275784460000068,2.9426299500002124,Tesla T4
+"C2-B FT last 2 blocks, no augmentation",end-to-end,13,cat-dog,same-type,83.42857142857143,2.264320052000585,3.8239785385706324,Tesla T4
+"C2-B FT last 2 blocks, no augmentation",end-to-end,14,cat-truck,cross-type,97.71428571428571,2.3904952010007037,2.9140338199990117,Tesla T4
+"C2-B FT last 2 blocks, no augmentation",end-to-end,15,bird-frog,same-type,95.0,2.2432581989996834,2.924724534285425,Tesla T4
+"C2-B FT last 2 blocks, no augmentation",end-to-end,16,frog-bird,same-type,94.14285714285714,2.3366184570004407,3.8163015600002836,Tesla T4
+"C2-B FT last 2 blocks, no augmentation",end-to-end,17,horse-bird,same-type,95.57142857142857,2.2641842620005264,2.9411718828565165,Tesla T4
+"C2-B FT last 2 blocks, no augmentation",end-to-end,18,horse-truck,cross-type,97.85714285714285,2.2422524269995847,2.9438403514294413,Tesla T4
+"C2-B FT last 2 blocks, no augmentation",end-to-end,19,automobile-horse,cross-type,98.71428571428571,2.430774835000193,3.6282017499992696,Tesla T4
+"C2-B FT last 2 blocks, no augmentation",end-to-end,20,horse-automobile,cross-type,99.0,2.2547758829996383,2.9330137028578713,Tesla T4
+"C2-B FT last 2 blocks, no augmentation",end-to-end,21,automobile-bird,cross-type,98.42857142857143,2.2435476669998025,2.9282946471422684,Tesla T4
+"C2-B FT last 2 blocks, no augmentation",end-to-end,22,bird-automobile,cross-type,99.0,2.467172620999918,3.3959933442851513,Tesla T4
+"C2-B FT last 2 blocks, no augmentation",end-to-end,23,dog-ship,cross-type,98.71428571428571,2.2408292529999017,2.905941844285605,Tesla T4
+"C2-B FT last 2 blocks, no augmentation",end-to-end,24,truck-deer,cross-type,98.57142857142858,2.2338003049999315,2.8917221328564273,Tesla T4
+"C2-B FT last 2 blocks, no augmentation",end-to-end,25,dog-automobile,cross-type,99.42857142857143,2.4602812820003237,3.2861526200005238,Tesla T4
+"C2-B FT last 2 blocks, no augmentation",end-to-end,26,ship-deer,cross-type,98.85714285714286,2.2401580969999486,2.976449712857305,Tesla T4
+"C2-B FT last 2 blocks, no augmentation",end-to-end,27,deer-bird,same-type,90.14285714285715,2.2265647159993023,2.885549298571277,Tesla T4
+"C2-B FT last 2 blocks, no augmentation",end-to-end,28,truck-bird,cross-type,98.42857142857143,2.582483709999906,3.0965892028572335,Tesla T4
+"C2-B FT last 2 blocks, no augmentation",end-to-end,29,ship-frog,cross-type,98.0,2.2387022150005578,2.884962098570603,Tesla T4
+C2-C ViT-S + logreg,cached,0,bird-ship,cross-type,99.57142857142857,,,Tesla T4
+C2-C ViT-S + logreg,cached,1,bird-truck,cross-type,99.57142857142857,,,Tesla T4
+C2-C ViT-S + logreg,cached,2,deer-automobile,cross-type,99.71428571428571,,,Tesla T4
+C2-C ViT-S + logreg,cached,3,dog-deer,same-type,98.57142857142858,,,Tesla T4
+C2-C ViT-S + logreg,cached,4,cat-ship,cross-type,99.71428571428571,,,Tesla T4
+C2-C ViT-S + logreg,cached,5,truck-dog,cross-type,99.71428571428571,,,Tesla T4
+C2-C ViT-S + logreg,cached,6,ship-automobile,same-type,99.71428571428571,,,Tesla T4
+C2-C ViT-S + logreg,cached,7,ship-dog,cross-type,99.85714285714286,,,Tesla T4
+C2-C ViT-S + logreg,cached,8,ship-frog,cross-type,100.0,,,Tesla T4
+C2-C ViT-S + logreg,cached,9,ship-deer,cross-type,99.57142857142857,,,Tesla T4
+C2-C ViT-S + logreg,cached,10,ship-bird,cross-type,99.42857142857143,,,Tesla T4
+C2-C ViT-S + logreg,cached,11,horse-ship,cross-type,99.28571428571429,,,Tesla T4
+C2-C ViT-S + logreg,cached,12,dog-ship,cross-type,99.57142857142857,,,Tesla T4
+C2-C ViT-S + logreg,cached,13,cat-dog,same-type,92.14285714285714,,,Tesla T4
+C2-C ViT-S + logreg,cached,14,cat-truck,cross-type,99.85714285714286,,,Tesla T4
+C2-C ViT-S + logreg,cached,15,bird-frog,same-type,99.0,,,Tesla T4
+C2-C ViT-S + logreg,cached,16,frog-bird,same-type,98.71428571428571,,,Tesla T4
+C2-C ViT-S + logreg,cached,17,horse-bird,same-type,99.0,,,Tesla T4
+C2-C ViT-S + logreg,cached,18,horse-truck,cross-type,99.57142857142857,,,Tesla T4
+C2-C ViT-S + logreg,cached,19,automobile-horse,cross-type,99.85714285714286,,,Tesla T4
+C2-C ViT-S + logreg,cached,20,horse-automobile,cross-type,100.0,,,Tesla T4
+C2-C ViT-S + logreg,cached,21,automobile-bird,cross-type,99.85714285714286,,,Tesla T4
+C2-C ViT-S + logreg,cached,22,bird-automobile,cross-type,99.85714285714286,,,Tesla T4
+C2-C ViT-S + logreg,cached,23,dog-ship,cross-type,100.0,,,Tesla T4
+C2-C ViT-S + logreg,cached,24,truck-deer,cross-type,100.0,,,Tesla T4
+C2-C ViT-S + logreg,cached,25,dog-automobile,cross-type,99.71428571428571,,,Tesla T4
+C2-C ViT-S + logreg,cached,26,ship-deer,cross-type,100.0,,,Tesla T4
+C2-C ViT-S + logreg,cached,27,deer-bird,same-type,96.85714285714285,,,Tesla T4
+C2-C ViT-S + logreg,cached,28,truck-bird,cross-type,99.42857142857143,,,Tesla T4
+C2-C ViT-S + logreg,cached,29,ship-frog,cross-type,99.71428571428571,,,Tesla T4
+C2-C ViT-B + logreg,cached,0,bird-ship,cross-type,99.85714285714286,,,Tesla T4
+C2-C ViT-B + logreg,cached,1,bird-truck,cross-type,99.85714285714286,,,Tesla T4
+C2-C ViT-B + logreg,cached,2,deer-automobile,cross-type,100.0,,,Tesla T4
+C2-C ViT-B + logreg,cached,3,dog-deer,same-type,99.71428571428571,,,Tesla T4
+C2-C ViT-B + logreg,cached,4,cat-ship,cross-type,100.0,,,Tesla T4
+C2-C ViT-B + logreg,cached,5,truck-dog,cross-type,100.0,,,Tesla T4
+C2-C ViT-B + logreg,cached,6,ship-automobile,same-type,100.0,,,Tesla T4
+C2-C ViT-B + logreg,cached,7,ship-dog,cross-type,99.85714285714286,,,Tesla T4
+C2-C ViT-B + logreg,cached,8,ship-frog,cross-type,99.85714285714286,,,Tesla T4
+C2-C ViT-B + logreg,cached,9,ship-deer,cross-type,99.57142857142857,,,Tesla T4
+C2-C ViT-B + logreg,cached,10,ship-bird,cross-type,99.57142857142857,,,Tesla T4
+C2-C ViT-B + logreg,cached,11,horse-ship,cross-type,100.0,,,Tesla T4
+C2-C ViT-B + logreg,cached,12,dog-ship,cross-type,99.71428571428571,,,Tesla T4
+C2-C ViT-B + logreg,cached,13,cat-dog,same-type,94.57142857142857,,,Tesla T4
+C2-C ViT-B + logreg,cached,14,cat-truck,cross-type,99.85714285714286,,,Tesla T4
+C2-C ViT-B + logreg,cached,15,bird-frog,same-type,99.42857142857143,,,Tesla T4
+C2-C ViT-B + logreg,cached,16,frog-bird,same-type,98.0,,,Tesla T4
+C2-C ViT-B + logreg,cached,17,horse-bird,same-type,99.28571428571429,,,Tesla T4
+C2-C ViT-B + logreg,cached,18,horse-truck,cross-type,99.57142857142857,,,Tesla T4
+C2-C ViT-B + logreg,cached,19,automobile-horse,cross-type,100.0,,,Tesla T4
+C2-C ViT-B + logreg,cached,20,horse-automobile,cross-type,99.85714285714286,,,Tesla T4
+C2-C ViT-B + logreg,cached,21,automobile-bird,cross-type,99.85714285714286,,,Tesla T4
+C2-C ViT-B + logreg,cached,22,bird-automobile,cross-type,99.85714285714286,,,Tesla T4
+C2-C ViT-B + logreg,cached,23,dog-ship,cross-type,100.0,,,Tesla T4
+C2-C ViT-B + logreg,cached,24,truck-deer,cross-type,100.0,,,Tesla T4
+C2-C ViT-B + logreg,cached,25,dog-automobile,cross-type,99.71428571428571,,,Tesla T4
+C2-C ViT-B + logreg,cached,26,ship-deer,cross-type,99.85714285714286,,,Tesla T4
+C2-C ViT-B + logreg,cached,27,deer-bird,same-type,99.14285714285714,,,Tesla T4
+C2-C ViT-B + logreg,cached,28,truck-bird,cross-type,100.0,,,Tesla T4
+C2-C ViT-B + logreg,cached,29,ship-frog,cross-type,99.85714285714286,,,Tesla T4
+C2-C ConvNeXt-T + logreg,cached,0,bird-ship,cross-type,99.28571428571429,,,Tesla T4
+C2-C ConvNeXt-T + logreg,cached,1,bird-truck,cross-type,99.57142857142857,,,Tesla T4
+C2-C ConvNeXt-T + logreg,cached,2,deer-automobile,cross-type,99.71428571428571,,,Tesla T4
+C2-C ConvNeXt-T + logreg,cached,3,dog-deer,same-type,98.57142857142858,,,Tesla T4
+C2-C ConvNeXt-T + logreg,cached,4,cat-ship,cross-type,99.28571428571429,,,Tesla T4
+C2-C ConvNeXt-T + logreg,cached,5,truck-dog,cross-type,100.0,,,Tesla T4
+C2-C ConvNeXt-T + logreg,cached,6,ship-automobile,same-type,99.71428571428571,,,Tesla T4
+C2-C ConvNeXt-T + logreg,cached,7,ship-dog,cross-type,99.28571428571429,,,Tesla T4
+C2-C ConvNeXt-T + logreg,cached,8,ship-frog,cross-type,99.42857142857143,,,Tesla T4
+C2-C ConvNeXt-T + logreg,cached,9,ship-deer,cross-type,99.71428571428571,,,Tesla T4
+C2-C ConvNeXt-T + logreg,cached,10,ship-bird,cross-type,99.42857142857143,,,Tesla T4
+C2-C ConvNeXt-T + logreg,cached,11,horse-ship,cross-type,99.85714285714286,,,Tesla T4
+C2-C ConvNeXt-T + logreg,cached,12,dog-ship,cross-type,99.85714285714286,,,Tesla T4
+C2-C ConvNeXt-T + logreg,cached,13,cat-dog,same-type,88.14285714285714,,,Tesla T4
+C2-C ConvNeXt-T + logreg,cached,14,cat-truck,cross-type,100.0,,,Tesla T4
+C2-C ConvNeXt-T + logreg,cached,15,bird-frog,same-type,99.0,,,Tesla T4
+C2-C ConvNeXt-T + logreg,cached,16,frog-bird,same-type,97.57142857142857,,,Tesla T4
+C2-C ConvNeXt-T + logreg,cached,17,horse-bird,same-type,98.71428571428571,,,Tesla T4
+C2-C ConvNeXt-T + logreg,cached,18,horse-truck,cross-type,99.28571428571429,,,Tesla T4
+C2-C ConvNeXt-T + logreg,cached,19,automobile-horse,cross-type,100.0,,,Tesla T4
+C2-C ConvNeXt-T + logreg,cached,20,horse-automobile,cross-type,100.0,,,Tesla T4
+C2-C ConvNeXt-T + logreg,cached,21,automobile-bird,cross-type,99.42857142857143,,,Tesla T4
+C2-C ConvNeXt-T + logreg,cached,22,bird-automobile,cross-type,99.71428571428571,,,Tesla T4
+C2-C ConvNeXt-T + logreg,cached,23,dog-ship,cross-type,99.28571428571429,,,Tesla T4
+C2-C ConvNeXt-T + logreg,cached,24,truck-deer,cross-type,99.85714285714286,,,Tesla T4
+C2-C ConvNeXt-T + logreg,cached,25,dog-automobile,cross-type,100.0,,,Tesla T4
+C2-C ConvNeXt-T + logreg,cached,26,ship-deer,cross-type,99.57142857142857,,,Tesla T4
+C2-C ConvNeXt-T + logreg,cached,27,deer-bird,same-type,98.28571428571429,,,Tesla T4
+C2-C ConvNeXt-T + logreg,cached,28,truck-bird,cross-type,99.28571428571429,,,Tesla T4
+C2-C ConvNeXt-T + logreg,cached,29,ship-frog,cross-type,99.85714285714286,,,Tesla T4
+C2-C ensemble ViT-B + ConvNeXt-T,cached,0,bird-ship,cross-type,99.57142857142857,,,Tesla T4
+C2-C ensemble ViT-B + ConvNeXt-T,cached,1,bird-truck,cross-type,99.71428571428571,,,Tesla T4
+C2-C ensemble ViT-B + ConvNeXt-T,cached,2,deer-automobile,cross-type,99.85714285714286,,,Tesla T4
+C2-C ensemble ViT-B + ConvNeXt-T,cached,3,dog-deer,same-type,99.28571428571429,,,Tesla T4
+C2-C ensemble ViT-B + ConvNeXt-T,cached,4,cat-ship,cross-type,100.0,,,Tesla T4
+C2-C ensemble ViT-B + ConvNeXt-T,cached,5,truck-dog,cross-type,100.0,,,Tesla T4
+C2-C ensemble ViT-B + ConvNeXt-T,cached,6,ship-automobile,same-type,99.85714285714286,,,Tesla T4
+C2-C ensemble ViT-B + ConvNeXt-T,cached,7,ship-dog,cross-type,99.85714285714286,,,Tesla T4
+C2-C ensemble ViT-B + ConvNeXt-T,cached,8,ship-frog,cross-type,99.57142857142857,,,Tesla T4
+C2-C ensemble ViT-B + ConvNeXt-T,cached,9,ship-deer,cross-type,99.71428571428571,,,Tesla T4
+C2-C ensemble ViT-B + ConvNeXt-T,cached,10,ship-bird,cross-type,99.57142857142857,,,Tesla T4
+C2-C ensemble ViT-B + ConvNeXt-T,cached,11,horse-ship,cross-type,100.0,,,Tesla T4
+C2-C ensemble ViT-B + ConvNeXt-T,cached,12,dog-ship,cross-type,99.71428571428571,,,Tesla T4
+C2-C ensemble ViT-B + ConvNeXt-T,cached,13,cat-dog,same-type,93.85714285714286,,,Tesla T4
+C2-C ensemble ViT-B + ConvNeXt-T,cached,14,cat-truck,cross-type,100.0,,,Tesla T4
+C2-C ensemble ViT-B + ConvNeXt-T,cached,15,bird-frog,same-type,99.57142857142857,,,Tesla T4
+C2-C ensemble ViT-B + ConvNeXt-T,cached,16,frog-bird,same-type,98.57142857142858,,,Tesla T4
+C2-C ensemble ViT-B + ConvNeXt-T,cached,17,horse-bird,same-type,99.42857142857143,,,Tesla T4
+C2-C ensemble ViT-B + ConvNeXt-T,cached,18,horse-truck,cross-type,99.42857142857143,,,Tesla T4
+C2-C ensemble ViT-B + ConvNeXt-T,cached,19,automobile-horse,cross-type,100.0,,,Tesla T4
+C2-C ensemble ViT-B + ConvNeXt-T,cached,20,horse-automobile,cross-type,100.0,,,Tesla T4
+C2-C ensemble ViT-B + ConvNeXt-T,cached,21,automobile-bird,cross-type,99.85714285714286,,,Tesla T4
+C2-C ensemble ViT-B + ConvNeXt-T,cached,22,bird-automobile,cross-type,99.85714285714286,,,Tesla T4
+C2-C ensemble ViT-B + ConvNeXt-T,cached,23,dog-ship,cross-type,99.85714285714286,,,Tesla T4
+C2-C ensemble ViT-B + ConvNeXt-T,cached,24,truck-deer,cross-type,100.0,,,Tesla T4
+C2-C ensemble ViT-B + ConvNeXt-T,cached,25,dog-automobile,cross-type,99.85714285714286,,,Tesla T4
+C2-C ensemble ViT-B + ConvNeXt-T,cached,26,ship-deer,cross-type,99.85714285714286,,,Tesla T4
+C2-C ensemble ViT-B + ConvNeXt-T,cached,27,deer-bird,same-type,99.28571428571429,,,Tesla T4
+C2-C ensemble ViT-B + ConvNeXt-T,cached,28,truck-bird,cross-type,99.85714285714286,,,Tesla T4
+C2-C ensemble ViT-B + ConvNeXt-T,cached,29,ship-frog,cross-type,99.85714285714286,,,Tesla T4
+C2-C ensemble all four,cached,0,bird-ship,cross-type,99.71428571428571,,,Tesla T4
+C2-C ensemble all four,cached,1,bird-truck,cross-type,99.71428571428571,,,Tesla T4
+C2-C ensemble all four,cached,2,deer-automobile,cross-type,99.71428571428571,,,Tesla T4
+C2-C ensemble all four,cached,3,dog-deer,same-type,99.14285714285714,,,Tesla T4
+C2-C ensemble all four,cached,4,cat-ship,cross-type,100.0,,,Tesla T4
+C2-C ensemble all four,cached,5,truck-dog,cross-type,100.0,,,Tesla T4
+C2-C ensemble all four,cached,6,ship-automobile,same-type,99.85714285714286,,,Tesla T4
+C2-C ensemble all four,cached,7,ship-dog,cross-type,100.0,,,Tesla T4
+C2-C ensemble all four,cached,8,ship-frog,cross-type,99.57142857142857,,,Tesla T4
+C2-C ensemble all four,cached,9,ship-deer,cross-type,99.71428571428571,,,Tesla T4
+C2-C ensemble all four,cached,10,ship-bird,cross-type,99.71428571428571,,,Tesla T4
+C2-C ensemble all four,cached,11,horse-ship,cross-type,100.0,,,Tesla T4
+C2-C ensemble all four,cached,12,dog-ship,cross-type,99.85714285714286,,,Tesla T4
+C2-C ensemble all four,cached,13,cat-dog,same-type,93.85714285714286,,,Tesla T4
+C2-C ensemble all four,cached,14,cat-truck,cross-type,100.0,,,Tesla T4
+C2-C ensemble all four,cached,15,bird-frog,same-type,99.71428571428571,,,Tesla T4
+C2-C ensemble all four,cached,16,frog-bird,same-type,99.0,,,Tesla T4
+C2-C ensemble all four,cached,17,horse-bird,same-type,99.42857142857143,,,Tesla T4
+C2-C ensemble all four,cached,18,horse-truck,cross-type,99.71428571428571,,,Tesla T4
+C2-C ensemble all four,cached,19,automobile-horse,cross-type,100.0,,,Tesla T4
+C2-C ensemble all four,cached,20,horse-automobile,cross-type,100.0,,,Tesla T4
+C2-C ensemble all four,cached,21,automobile-bird,cross-type,100.0,,,Tesla T4
+C2-C ensemble all four,cached,22,bird-automobile,cross-type,99.85714285714286,,,Tesla T4
+C2-C ensemble all four,cached,23,dog-ship,cross-type,100.0,,,Tesla T4
+C2-C ensemble all four,cached,24,truck-deer,cross-type,100.0,,,Tesla T4
+C2-C ensemble all four,cached,25,dog-automobile,cross-type,99.85714285714286,,,Tesla T4
+C2-C ensemble all four,cached,26,ship-deer,cross-type,100.0,,,Tesla T4
+C2-C ensemble all four,cached,27,deer-bird,same-type,99.14285714285714,,,Tesla T4
+C2-C ensemble all four,cached,28,truck-bird,cross-type,99.71428571428571,,,Tesla T4
+C2-C ensemble all four,cached,29,ship-frog,cross-type,99.85714285714286,,,Tesla T4
+C2-A ViT-Tiny + logreg,end-to-end,0,bird-ship,cross-type,99.0,0.7553406870001709,2.583078355714211,Tesla T4
+C2-A ViT-Tiny + logreg,end-to-end,1,bird-truck,cross-type,99.42857142857143,0.7271678170000087,2.859780495715053,Tesla T4
+C2-A ViT-Tiny + logreg,end-to-end,2,deer-automobile,cross-type,99.71428571428571,0.7765590270000757,2.9588119700006894,Tesla T4
+C2-A ViT-Tiny + logreg,end-to-end,3,dog-deer,same-type,98.14285714285714,1.1419330879998597,3.6005759300002995,Tesla T4
+C2-A ViT-Tiny + logreg,end-to-end,4,cat-ship,cross-type,99.28571428571429,0.7610252479998962,2.8433489799993237,Tesla T4
+C2-C ViT-S + logreg,end-to-end,0,bird-ship,cross-type,99.57142857142857,0.8763824550005666,3.186827984285888,Tesla T4
+C2-C ViT-S + logreg,end-to-end,1,bird-truck,cross-type,99.57142857142857,0.811458032999326,3.1308285357148895,Tesla T4
+C2-C ViT-S + logreg,end-to-end,2,deer-automobile,cross-type,99.71428571428571,1.0005817580004077,3.8857479299999147,Tesla T4
+C2-C ViT-S + logreg,end-to-end,3,dog-deer,same-type,98.57142857142858,0.9133765879996645,2.9748023414283256,Tesla T4
+C2-C ViT-S + logreg,end-to-end,4,cat-ship,cross-type,99.71428571428571,0.8267867130007289,3.0362388828572358,Tesla T4
+C2-C ViT-B + logreg,end-to-end,0,bird-ship,cross-type,99.85714285714286,1.2110241440004756,4.641481027141968,Tesla T4
+C2-C ViT-B + logreg,end-to-end,1,bird-truck,cross-type,99.85714285714286,2.3427813899998,4.984734648572028,Tesla T4
+C2-C ViT-B + logreg,end-to-end,2,deer-automobile,cross-type,100.0,1.273168409000391,4.767839688570997,Tesla T4
+C2-C ViT-B + logreg,end-to-end,3,dog-deer,same-type,99.71428571428571,1.293056274999799,5.206854367143023,Tesla T4
+C2-C ViT-B + logreg,end-to-end,4,cat-ship,cross-type,100.0,1.519613823000327,4.803050705713758,Tesla T4
+C2-C ConvNeXt-T + logreg,end-to-end,0,bird-ship,cross-type,99.28571428571429,1.0923757900000055,3.891307835714802,Tesla T4
+C2-C ConvNeXt-T + logreg,end-to-end,1,bird-truck,cross-type,99.57142857142857,1.0898645419993045,4.246481394285573,Tesla T4
+C2-C ConvNeXt-T + logreg,end-to-end,2,deer-automobile,cross-type,99.71428571428571,1.7727679510007874,3.945764947142639,Tesla T4
+C2-C ConvNeXt-T + logreg,end-to-end,3,dog-deer,same-type,98.57142857142858,1.0721671080000306,3.8854162028578036,Tesla T4
+C2-C ConvNeXt-T + logreg,end-to-end,4,cat-ship,cross-type,99.28571428571429,1.0862521930002913,3.858136094284938,Tesla T4
+C2-C ensemble ViT-B + ConvNeXt-T,end-to-end,0,bird-ship,cross-type,99.57142857142857,3.1268676350000533,8.605741540000704,Tesla T4
+C2-C ensemble ViT-B + ConvNeXt-T,end-to-end,1,bird-truck,cross-type,99.71428571428571,2.0415180420004617,9.334293825713758,Tesla T4
+C2-C ensemble ViT-B + ConvNeXt-T,end-to-end,2,deer-automobile,cross-type,99.85714285714286,2.0220774489998803,8.54695451142886,Tesla T4
+C2-C ensemble ViT-B + ConvNeXt-T,end-to-end,3,dog-deer,same-type,99.28571428571429,3.290095764000398,8.873491039999603,Tesla T4
+C2-C ensemble ViT-B + ConvNeXt-T,end-to-end,4,cat-ship,cross-type,100.0,2.0918539419999433,9.448258769999873,Tesla T4
+C2-C ensemble all four,end-to-end,0,bird-ship,cross-type,99.71428571428571,3.137262743000065,14.990545567141973,Tesla T4
+C2-C ensemble all four,end-to-end,1,bird-truck,cross-type,99.71428571428571,3.264066548000301,14.019757299999712,Tesla T4
+C2-C ensemble all four,end-to-end,2,deer-automobile,cross-type,99.71428571428571,3.0971309469996413,14.973974345714721,Tesla T4
+C2-C ensemble all four,end-to-end,3,dog-deer,same-type,99.14285714285714,3.2086574840004687,15.027031394285066,Tesla T4
+C2-C ensemble all four,end-to-end,4,cat-ship,cross-type,100.0,3.258808874999886,14.00536822857118,Tesla T4

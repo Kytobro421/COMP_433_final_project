@@ -1,0 +1,168 @@
+{
+  "full_10_seeds": {
+    "vit_linear_probe": {
+      "accuracy_pct": {
+        "mean": 98.95714285714286,
+        "std": 0.6882393983111936
+      },
+      "training_seconds": {
+        "mean": 4.135634233278688,
+        "std": 0.8951589137722672
+      },
+      "inference_seconds": {
+        "mean": 2.698488100070972,
+        "std": 0.2552126919640459
+      },
+      "inference_ms_per_image": {
+        "mean": 3.854983000101388,
+        "std": 0.36458955994863684
+      }
+    },
+    "vit_partial_ft": {
+      "accuracy_pct": {
+        "mean": 99.17142857142856,
+        "std": 0.4814942727529361
+      },
+      "training_seconds": {
+        "mean": 4.611333242012188,
+        "std": 0.8138532964297533
+      },
+      "inference_seconds": {
+        "mean": 2.5939360543270595,
+        "std": 0.2069837898416972
+      },
+      "inference_ms_per_image": {
+        "mean": 3.7056229347529417,
+        "std": 0.2956911283452817
+      }
+    },
+    "convnext_linear_probe": {
+      "accuracy_pct": {
+        "mean": 99.3,
+        "std": 0.4537822906933858
+      },
+      "training_seconds": {
+        "mean": 13.00746657520067,
+        "std": 1.7885317445303783
+      },
+      "inference_seconds": {
+        "mean": 8.969107054185589,
+        "std": 1.117058379543074
+      },
+      "inference_ms_per_image": {
+        "mean": 12.813010077407984,
+        "std": 1.5957976850615343
+      }
+    }
+  },
+  "ablations": {
+    "vit_linear_lr_3e-4": {
+      "accuracy_pct": {
+        "mean": 95.67142857142856,
+        "std": 2.4545251837271964
+      },
+      "training_seconds": {
+        "mean": 2.263645220710896,
+        "std": 0.18456475945210682
+      },
+      "inference_seconds": {
+        "mean": 1.6669201957061888,
+        "std": 0.5205244095843029
+      },
+      "inference_ms_per_image": {
+        "mean": 2.381314565294555,
+        "std": 0.7436062994061469
+      }
+    },
+    "vit_linear_lr_1e-3": {
+      "accuracy_pct": {
+        "mean": 98.95714285714286,
+        "std": 0.6882393983111936
+      },
+      "training_seconds": {
+        "mean": 2.25881915820064,
+        "std": 0.18793193147473625
+      },
+      "inference_seconds": {
+        "mean": 1.4915344583801926,
+        "std": 0.06789372255974818
+      },
+      "inference_ms_per_image": {
+        "mean": 2.130763511971703,
+        "std": 0.09699103222821176
+      }
+    },
+    "vit_partial_backbone_lr_1e-5": {
+      "accuracy_pct": {
+        "mean": 98.97142857142856,
+        "std": 0.6992707571725939
+      },
+      "training_seconds": {
+        "mean": 2.5742851373972373,
+        "std": 0.08626769137109296
+      },
+      "inference_seconds": {
+        "mean": 1.4579512667958625,
+        "std": 0.026822141598165067
+      },
+      "inference_ms_per_image": {
+        "mean": 2.0827875239940896,
+        "std": 0.03831734514023577
+      }
+    },
+    "vit_partial_backbone_lr_1e-4": {
+      "accuracy_pct": {
+        "mean": 99.17142857142856,
+        "std": 0.4814942727529361
+      },
+      "training_seconds": {
+        "mean": 2.553031949873548,
+        "std": 0.05819980566247279
+      },
+      "inference_seconds": {
+        "mean": 1.4711986832902766,
+        "std": 0.03270380574261171
+      },
+      "inference_ms_per_image": {
+        "mean": 2.1017124047003954,
+        "std": 0.046719722489445295
+      }
+    },
+    "vit_partial_no_augment": {
+      "accuracy_pct": {
+        "mean": 99.17142857142856,
+        "std": 0.4814942727529361
+      },
+      "training_seconds": {
+        "mean": 2.7677451875875705,
+        "std": 0.10773882665143245
+      },
+      "inference_seconds": {
+        "mean": 1.628333037509583,
+        "std": 0.09893627116915374
+      },
+      "inference_ms_per_image": {
+        "mean": 2.3261900535851185,
+        "std": 0.1413375302416482
+      }
+    },
+    "vit_partial_augment": {
+      "accuracy_pct": {
+        "mean": 99.1,
+        "std": 0.6762743073454045
+      },
+      "training_seconds": {
+        "mean": 3.0978944919188507,
+        "std": 0.09045627662087141
+      },
+      "inference_seconds": {
+        "mean": 1.7085948582971469,
+        "std": 0.05929749749356574
+      },
+      "inference_ms_per_image": {
+        "mean": 2.440849797567352,
+        "std": 0.08471071070509392
+      }
+    }
+  }
+}

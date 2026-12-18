@@ -1,0 +1,151 @@
+method,instance,classes,pair,acc,train_s,infer_ms_per_img,device
+C2 testbed: frozen ViT-Tiny + SGD head,1,dog-ship,cross-type,99.25,4.067406220000066,3.5245136644999775,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,2,bird-airplane,cross-type,96.25,2.6595162870000877,3.684137897000028,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,3,deer-frog,same-type,97.0,2.2953155270001844,3.3246423594999897,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,4,ship-dog,cross-type,99.4,1.6669902899998306,3.6369339474999833,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,5,truck-horse,cross-type,99.25,2.665917837999814,3.541300295000042,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,6,deer-bird,same-type,93.45,4.693624975000148,3.3908458959999734,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,7,cat-deer,same-type,94.6,1.7252571189999344,3.08181533100003,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,8,frog-deer,same-type,96.15,1.5644641829999273,3.6262327265000067,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,9,dog-cat,same-type,85.1,4.499137443000109,3.462568382499967,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,10,ship-automobile,same-type,97.65,4.6074907140000505,3.6657901989999573,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,11,truck-automobile,same-type,92.65,7.311042283999996,3.467644984000003,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,12,airplane-deer,cross-type,98.65,1.6200977339999554,3.3335171645001083,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,13,frog-dog,same-type,97.85000000000001,3.400588831999812,3.1309566890000724,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,14,automobile-cat,cross-type,98.7,2.0104909889998908,3.482083927000076,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,15,airplane-deer,cross-type,98.35000000000001,1.5701138049998917,3.391298999000014,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,16,frog-horse,same-type,98.7,3.3321553250000306,3.0847267020000118,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,17,dog-bird,same-type,96.85000000000001,3.08887084700018,3.536771941999973,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,18,airplane-bird,cross-type,95.3,3.6423876530000143,3.451090539500001,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,19,frog-airplane,cross-type,97.85000000000001,2.155294364999918,3.450499323000031,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,20,bird-truck,cross-type,99.15,1.7355579039999611,3.0955775955001172,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,21,automobile-cat,cross-type,99.4,1.5755301710000822,3.682185397000012,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,22,horse-frog,same-type,98.85000000000001,2.088905368000269,3.133124483000074,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,23,frog-dog,same-type,98.1,3.222088595999594,3.294265584500181,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,24,cat-ship,cross-type,98.6,2.9009488219999184,3.3934895669999605,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,25,bird-automobile,cross-type,98.85000000000001,2.0599455299998226,3.459248654000021,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,26,dog-cat,same-type,86.25,2.1968176440000207,3.0734720070001913,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,27,airplane-ship,same-type,93.60000000000001,2.1145757249996677,3.3952995795000334,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,28,cat-truck,cross-type,98.45,1.5932097189997876,3.4430839325000306,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,29,truck-cat,cross-type,98.1,6.7981170110001585,3.4758693574999597,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,30,bird-cat,same-type,94.75,1.5788117860001876,3.0884423739998965,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,31,horse-bird,same-type,97.2,1.618013622000035,3.4944264385001134,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,32,frog-dog,same-type,97.95,1.593638933999955,3.555644011500135,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,33,automobile-deer,cross-type,99.7,1.7505913169998166,3.31568794650002,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,34,truck-deer,cross-type,99.5,1.5754904580003313,3.687306066000019,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,35,automobile-dog,cross-type,99.65,1.573062544000095,3.2193410039999435,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,36,bird-dog,same-type,96.45,1.751979011000003,3.163384611000083,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,37,airplane-deer,cross-type,98.55000000000001,2.0800275579999834,3.465605384499895,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,38,ship-frog,cross-type,99.5,1.578953140000067,3.106510700499939,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,39,cat-truck,cross-type,98.05,1.5844720999998572,3.397886668999945,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,40,frog-ship,cross-type,98.9,2.210287732999859,3.472524840999995,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,41,horse-dog,same-type,95.85000000000001,1.601441664000049,3.1089145040000403,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,42,cat-airplane,cross-type,97.1,4.221539178000057,3.104004137499942,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,43,airplane-horse,cross-type,98.7,3.2067162830003326,3.7036339259998385,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,44,frog-horse,same-type,98.4,1.5904843960001926,3.3622405609999078,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,45,airplane-horse,cross-type,98.85000000000001,1.7566811420001613,3.142485076499952,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,46,dog-deer,same-type,96.7,2.1009514039997157,3.465140838000025,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,47,cat-frog,same-type,95.7,2.531679126000199,3.7209725939999316,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,48,horse-automobile,cross-type,98.85000000000001,2.1480150040001718,3.1236768629999005,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,49,horse-bird,same-type,96.45,1.6057836459999635,3.6711193329999787,Tesla T4
+C2 testbed: frozen ViT-Tiny + SGD head,50,deer-automobile,cross-type,99.55000000000001,1.6048702430002777,3.3145754815000146,Tesla T4
+C2-C ViT-B + logreg,1,dog-ship,cross-type,99.9,1.59788730199989,4.714420739999923,Tesla T4
+C2-C ViT-B + logreg,2,bird-airplane,cross-type,99.05000000000001,2.545370780000212,4.755182874999946,Tesla T4
+C2-C ViT-B + logreg,3,deer-frog,same-type,99.5,1.232348876999822,4.984301978500071,Tesla T4
+C2-C ViT-B + logreg,4,ship-dog,cross-type,99.9,1.2054892440000913,5.0316917874999945,Tesla T4
+C2-C ViT-B + logreg,5,truck-horse,cross-type,99.9,1.2617211020001378,4.999994964000052,Tesla T4
+C2-C ViT-B + logreg,6,deer-bird,same-type,98.55000000000001,1.2328557360001469,4.963592715499999,Tesla T4
+C2-C ViT-B + logreg,7,cat-deer,same-type,98.6,1.2527275080001345,4.801296083000125,Tesla T4
+C2-C ViT-B + logreg,8,frog-deer,same-type,99.45,1.845186754000224,4.740907191999895,Tesla T4
+C2-C ViT-B + logreg,9,dog-cat,same-type,94.75,1.6784940279999319,4.963698931999943,Tesla T4
+C2-C ViT-B + logreg,10,ship-automobile,same-type,99.6,1.2526912620000985,4.977620325999851,Tesla T4
+C2-C ViT-B + logreg,11,truck-automobile,same-type,97.85000000000001,1.2251550549999592,4.976175435500181,Tesla T4
+C2-C ViT-B + logreg,12,airplane-deer,cross-type,99.85000000000001,1.273759999000049,5.0088004985000225,Tesla T4
+C2-C ViT-B + logreg,13,frog-dog,same-type,99.65,1.281090096999833,4.9281101990000025,Tesla T4
+C2-C ViT-B + logreg,14,automobile-cat,cross-type,99.65,1.3941042090000337,4.73869705449988,Tesla T4
+C2-C ViT-B + logreg,15,airplane-deer,cross-type,99.8,2.648230542999954,4.825046172500151,Tesla T4
+C2-C ViT-B + logreg,16,frog-horse,same-type,99.75,1.2247463640001115,5.008969174999947,Tesla T4
+C2-C ViT-B + logreg,17,dog-bird,same-type,98.85000000000001,1.2243418579996614,4.98163015099999,Tesla T4
+C2-C ViT-B + logreg,18,airplane-bird,cross-type,99.4,1.2521198350000304,4.973555615999885,Tesla T4
+C2-C ViT-B + logreg,19,frog-airplane,cross-type,99.85000000000001,1.184912961000009,5.001886238999987,Tesla T4
+C2-C ViT-B + logreg,20,bird-truck,cross-type,99.9,1.2287978330000442,4.85434455949985,Tesla T4
+C2-C ViT-B + logreg,21,automobile-cat,cross-type,99.75,1.7070310670001163,4.680747759499809,Tesla T4
+C2-C ViT-B + logreg,22,horse-frog,same-type,99.8,2.313503823999781,4.86883570100008,Tesla T4
+C2-C ViT-B + logreg,23,frog-dog,same-type,99.65,1.2265787149999596,5.03469601200004,Tesla T4
+C2-C ViT-B + logreg,24,cat-ship,cross-type,99.45,1.2251421759997356,5.012796124500028,Tesla T4
+C2-C ViT-B + logreg,25,bird-automobile,cross-type,99.9,1.2466557110001304,4.993448412499902,Tesla T4
+C2-C ViT-B + logreg,26,dog-cat,same-type,94.95,1.2626550429999952,4.973931443500078,Tesla T4
+C2-C ViT-B + logreg,27,airplane-ship,same-type,98.1,1.2565867439998328,4.829357944000094,Tesla T4
+C2-C ViT-B + logreg,28,cat-truck,cross-type,99.7,1.6973420780000197,4.786237578499822,Tesla T4
+C2-C ViT-B + logreg,29,truck-cat,cross-type,99.6,1.3884382899996126,4.943935790000069,Tesla T4
+C2-C ViT-B + logreg,30,bird-cat,same-type,98.5,1.2302783609998187,5.013213877499993,Tesla T4
+C2-C ViT-B + logreg,31,horse-bird,same-type,99.0,1.2154773910001495,5.007218708999972,Tesla T4
+C2-C ViT-B + logreg,32,frog-dog,same-type,99.55000000000001,1.2580435849999958,5.016792000500118,Tesla T4
+C2-C ViT-B + logreg,33,automobile-deer,cross-type,99.95,1.269057612999859,4.912983504000067,Tesla T4
+C2-C ViT-B + logreg,34,truck-deer,cross-type,99.85000000000001,1.491362669999944,4.729384724500051,Tesla T4
+C2-C ViT-B + logreg,35,automobile-dog,cross-type,99.85000000000001,2.072055870999975,4.899864398500085,Tesla T4
+C2-C ViT-B + logreg,36,bird-dog,same-type,98.55000000000001,1.239119323000068,5.065842427500002,Tesla T4
+C2-C ViT-B + logreg,37,airplane-deer,cross-type,99.75,1.2878342530002556,5.055192390499997,Tesla T4
+C2-C ViT-B + logreg,38,ship-frog,cross-type,99.85000000000001,1.227432533999945,5.014928842500012,Tesla T4
+C2-C ViT-B + logreg,39,cat-truck,cross-type,99.5,1.2415810580000652,5.056112676499879,Tesla T4
+C2-C ViT-B + logreg,40,frog-ship,cross-type,99.85000000000001,1.2351573089999874,4.880676222499915,Tesla T4
+C2-C ViT-B + logreg,41,horse-dog,same-type,98.9,1.9244206159996793,4.824547925000161,Tesla T4
+C2-C ViT-B + logreg,42,cat-airplane,cross-type,99.35000000000001,1.596977374999824,5.028931052999951,Tesla T4
+C2-C ViT-B + logreg,43,airplane-horse,cross-type,99.4,1.2310785490003582,5.013389320999977,Tesla T4
+C2-C ViT-B + logreg,44,frog-horse,same-type,99.75,1.200260256999627,4.966762902000028,Tesla T4
+C2-C ViT-B + logreg,45,airplane-horse,cross-type,99.6,1.2698428789999525,5.00062605800008,Tesla T4
+C2-C ViT-B + logreg,46,dog-deer,same-type,99.15,1.2655996459998278,4.973844491500131,Tesla T4
+C2-C ViT-B + logreg,47,cat-frog,same-type,99.0,1.4518115639998541,4.815637752000157,Tesla T4
+C2-C ViT-B + logreg,48,horse-automobile,cross-type,99.9,2.2759363739996843,4.810920755000097,Tesla T4
+C2-C ViT-B + logreg,49,horse-bird,same-type,99.15,1.33078184399983,5.079437150000103,Tesla T4
+C2-C ViT-B + logreg,50,deer-automobile,cross-type,99.85000000000001,1.258320313999775,5.120061948000057,Tesla T4
+C2-C ViT-S + logreg,1,dog-ship,cross-type,99.65,0.8955887299998722,3.5652319050000187,Tesla T4
+C2-C ViT-S + logreg,2,bird-airplane,cross-type,98.5,0.9569777889996658,3.186713900500081,Tesla T4
+C2-C ViT-S + logreg,3,deer-frog,same-type,98.9,0.869336604000182,3.619237084999895,Tesla T4
+C2-C ViT-S + logreg,4,ship-dog,cross-type,99.8,0.8585382000001118,3.213192399000036,Tesla T4
+C2-C ViT-S + logreg,5,truck-horse,cross-type,99.8,0.8957879920003506,3.6175436444998468,Tesla T4
+C2-C ViT-S + logreg,6,deer-bird,same-type,97.5,0.8496369569998024,3.3612760290000097,Tesla T4
+C2-C ViT-S + logreg,7,cat-deer,same-type,98.3,1.5713369430000057,3.2808749825001087,Tesla T4
+C2-C ViT-S + logreg,8,frog-deer,same-type,98.75,0.8709849870001563,3.590855167999962,Tesla T4
+C2-C ViT-S + logreg,9,dog-cat,same-type,92.55,0.8694002050001473,3.1728791900000033,Tesla T4
+C2-C ViT-S + logreg,10,ship-automobile,same-type,99.25,0.8543363529997805,3.5885901379999723,Tesla T4
+C2-C ViT-S + logreg,11,truck-automobile,same-type,95.95,0.876458047000142,3.1694080135000604,Tesla T4
+C2-C ViT-S + logreg,12,airplane-deer,cross-type,99.8,1.6877343719997953,3.470993365500135,Tesla T4
+C2-C ViT-S + logreg,13,frog-dog,same-type,99.3,0.8642536369998197,3.5243447095001557,Tesla T4
+C2-C ViT-S + logreg,14,automobile-cat,cross-type,99.5,1.0851910179999322,3.158704230000012,Tesla T4
+C2-C ViT-S + logreg,15,airplane-deer,cross-type,99.6,0.8581245899999885,3.592736249000154,Tesla T4
+C2-C ViT-S + logreg,16,frog-horse,same-type,99.5,0.8671672280001985,3.166631670000015,Tesla T4
+C2-C ViT-S + logreg,17,dog-bird,same-type,98.1,0.8970243000003393,3.587378331999844,Tesla T4
+C2-C ViT-S + logreg,18,airplane-bird,cross-type,98.25,0.8972096349998537,3.261784846500177,Tesla T4
+C2-C ViT-S + logreg,19,frog-airplane,cross-type,99.65,1.551024865999807,3.388157739500002,Tesla T4
+C2-C ViT-S + logreg,20,bird-truck,cross-type,99.8,0.8727096359998541,3.524715825499925,Tesla T4
+C2-C ViT-S + logreg,21,automobile-cat,cross-type,99.6,0.8712710380000317,3.145413116999862,Tesla T4
+C2-C ViT-S + logreg,22,horse-frog,same-type,99.65,0.845691934000115,3.5735104460000002,Tesla T4
+C2-C ViT-S + logreg,23,frog-dog,same-type,99.2,0.8479107789999034,3.180623077499831,Tesla T4
+C2-C ViT-S + logreg,24,cat-ship,cross-type,99.4,1.0470337860001564,3.511699194499897,Tesla T4
+C2-C ViT-S + logreg,25,bird-automobile,cross-type,99.95,0.8537366509999629,3.370115577999968,Tesla T4
+C2-C ViT-S + logreg,26,dog-cat,same-type,93.35,1.747419001000253,3.2828386159999354,Tesla T4
+C2-C ViT-S + logreg,27,airplane-ship,same-type,97.5,0.8753699649996634,3.560694504000139,Tesla T4
+C2-C ViT-S + logreg,28,cat-truck,cross-type,99.55000000000001,0.8560641720000604,3.1270894214999316,Tesla T4
+C2-C ViT-S + logreg,29,truck-cat,cross-type,99.5,0.8624520970001868,3.5118687454998962,Tesla T4
+C2-C ViT-S + logreg,30,bird-cat,same-type,97.7,0.8392738550001013,3.168936638499872,Tesla T4
+C2-C ViT-S + logreg,31,horse-bird,same-type,99.2,1.971538666000015,3.4300140425000336,Tesla T4
+C2-C ViT-S + logreg,32,frog-dog,same-type,99.25,0.8700907379998171,3.568010473999948,Tesla T4
+C2-C ViT-S + logreg,33,automobile-deer,cross-type,99.8,0.930778306999855,3.1947150230000716,Tesla T4
+C2-C ViT-S + logreg,34,truck-deer,cross-type,99.6,0.8520756880002409,3.582518313000037,Tesla T4
+C2-C ViT-S + logreg,35,automobile-dog,cross-type,99.8,0.8323057950001385,3.1440056789999744,Tesla T4
+C2-C ViT-S + logreg,36,bird-dog,same-type,97.85000000000001,0.8396595250001155,3.47722191150001,Tesla T4
+C2-C ViT-S + logreg,37,airplane-deer,cross-type,99.75,0.8621695659999205,3.269662745000005,Tesla T4
+C2-C ViT-S + logreg,38,ship-frog,cross-type,99.8,1.9413813090000076,3.26028446600003,Tesla T4
+C2-C ViT-S + logreg,39,cat-truck,cross-type,99.55000000000001,0.8479044169998815,3.5640740540000024,Tesla T4
+C2-C ViT-S + logreg,40,frog-ship,cross-type,99.9,0.8507366510002612,3.138393874500025,Tesla T4
+C2-C ViT-S + logreg,41,horse-dog,same-type,98.3,0.8797261879999496,3.5696924290000425,Tesla T4
+C2-C ViT-S + logreg,42,cat-airplane,cross-type,99.55000000000001,0.861594771,3.1244962025000405,Tesla T4
+C2-C ViT-S + logreg,43,airplane-horse,cross-type,98.75,1.0869761339999968,3.5521863189999294,Tesla T4
+C2-C ViT-S + logreg,44,frog-horse,same-type,99.7,0.8525014450001436,3.386279161999937,Tesla T4
+C2-C ViT-S + logreg,45,airplane-horse,cross-type,99.5,1.2078770089997306,3.231026344500151,Tesla T4
+C2-C ViT-S + logreg,46,dog-deer,same-type,98.85000000000001,0.8704866100001709,3.5694287659998736,Tesla T4
+C2-C ViT-S + logreg,47,cat-frog,same-type,98.35000000000001,0.8925043389999701,3.1771372350001457,Tesla T4
+C2-C ViT-S + logreg,48,horse-automobile,cross-type,99.5,0.8872381820001465,3.5758326264999596,Tesla T4
+C2-C ViT-S + logreg,49,horse-bird,same-type,99.35000000000001,0.8781805950002308,3.1962800384999355,Tesla T4
+C2-C ViT-S + logreg,50,deer-automobile,cross-type,99.8,1.5896100310001202,3.265015395500086,Tesla T4
