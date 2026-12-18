@@ -2,75 +2,76 @@
 import torch
 from torch import nn
 
-from experiment import run, parser
+from experiment_update1 import run, parser
 
 
-# Baseline CNN architecture
 class CNN(nn.Module):
 
-    def __init__(self):
+    def __init__(self, filters=16):
         super().__init__()
 
-        # First convolutional layer
+        #first convolution layer
         self.conv1 = nn.Conv2d(
             in_channels=3,
-            out_channels=16,
+            out_channels=filters,
             kernel_size=3,
             padding=1
         )
 
-        # Second convolutional layer
+        #2nd conv layer
         self.conv2 = nn.Conv2d(
-            in_channels=16,
-            out_channels=32,
+            in_channels=filters,
+            out_channels=filters * 2,
             kernel_size=3,
             padding=1
         )
 
-        # Activation function
+        #activation
         self.relu = nn.ReLU()
 
-        # Pooling layer
+        #pooling
         self.pool = nn.MaxPool2d(
             kernel_size=2,
             stride=2
         )
 
-        # Classification layer
-        self.fc = nn.Linear(32 * 8 * 8, 2)
+        #classification layer
+        self.fc = nn.Linear(filters * 2 * 8 * 8, 2)
 
     def forward(self, x):
 
-        # First convolutional block
+        #1st convolution block
         x = self.conv1(x)
         x = self.relu(x)
         x = self.pool(x)
 
-        # Second convolutional block
+        #2nd convolutional block
         x = self.conv2(x)
         x = self.relu(x)
         x = self.pool(x)
 
-        # Flatten the feature maps
         x = torch.flatten(x, start_dim=1)
 
-        # Generate classification scores
+        #classification scores
         x = self.fc(x)
 
         return x
 
 
-# Create a fresh CNN
-def make_cnn():
+#create CNN
+def make_cnn(filters=16):
 
-    return CNN()
+    return CNN(filters)
 
 
-# Run the experiment using the CNN
+#run experiment with CNN
 if __name__ == "__main__":
 
-    args = parser().parse_args()
+    config = parser()
+    config.add_argument("--filters", type=int, default=16)
 
-    args.method = "cnn"
+    args = config.parse_args()
 
-    run(args, model_factory=make_cnn)
+    args.method = f"cnn_filters{args.filters}"
+
+    run(args, model_factory=lambda: make_cnn(args.filters))

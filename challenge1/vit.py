@@ -1,17 +1,17 @@
 
 from timm.models.vision_transformer import VisionTransformer
-from experiment import run, parser
+from experiment_update1 import run, parser
 
 
-# Create the baseline Vision Transformer
-def make_vit():
+#create Vision Transformer
+def make_vit(embed_dim=128):
 
     model = VisionTransformer(
         img_size=32,
         patch_size=4,
         in_chans=3,
         num_classes=2,
-        embed_dim=128,
+        embed_dim=embed_dim,
         depth=3,
         num_heads=4,
         mlp_ratio=2.0,
@@ -23,11 +23,14 @@ def make_vit():
     return model
 
 
-# Run the experiment using the ViT
+#run experiment with ViT
 if __name__ == "__main__":
 
-    args = parser().parse_args()
+    config = parser()
+    config.add_argument("--embed-dim", type=int, default=128)
 
-    args.method = "vit"
+    args = config.parse_args()
 
-    run(args, model_factory=make_vit)
+    args.method = f"vit_embed{args.embed_dim}"
+
+    run(args, model_factory=lambda: make_vit(args.embed_dim))
